@@ -1,1 +1,1039 @@
-# bluehaven
+# BLUEHAVEN
+## Game Design Document
+
+**Version:** 0.2  
+**Date:** 14 December 2026  
+**Genre:** First-person 3D underwater exploration, survival, and fabrication  
+**Primary focus:** Exploration, discovery, atmosphere, and progression  
+**Setting:** An alien ocean planet  
+**Working planet name:** Nerith  
+**Target experience:** A vast, mysterious, visually stunning underwater world.
+
+---
+
+# 1. Game Overview
+
+BLUEHAVEN is a first-person underwater exploration and survival game set on an almost entirely ocean-covered alien planet.
+
+The player is a human survivor of a crashed scientific space vessel. Stranded beneath the waves, they must explore an unfamiliar ecosystem, recover lost technology, establish underwater bases, and gradually reconstruct the technology needed to survive.
+
+The planet is beautiful, but its oceans conceal enormous geological formations, unfamiliar organisms, abandoned technology, and regions that become increasingly hostile and unsettling with depth.
+
+The central experience is exploration. Survival systems provide the limitations and challenges that make exploration meaningful.
+
+### Core pillars
+
+1. **Exploration:** Discover an enormous interconnected alien ocean.
+2. **Discovery:** Investigate unfamiliar organisms, environments, and technology.
+3. **Progression:** Recover blueprints and fabricate increasingly advanced equipment.
+4. **Survival:** Manage oxygen, equipment, and environmental hazards.
+5. **Atmosphere:** Create a world that can be peaceful, beautiful, mysterious, and terrifying.
+6. **Construction:** Establish bases that become the player's research and exploration hubs.
+
+# 2. Setting
+
+## Planet Nerith
+
+Nerith is an alien planet covered almost entirely by ocean.
+
+Its geography consists of enormous underwater environments connected across a continuous planetary landscape.
+
+The planet contains:
+- Vast coral ecosystems.
+- Underwater forests.
+- Geological formations and caves.
+- Deep ocean trenches.
+- Volcanic regions.
+- Unusual mineral deposits.
+- Bioluminescent ecosystems.
+- Ancient structures and unexplained technology.
+
+Only two or three islands exist above the ocean's surface. They are separated by enormous distances and are not intended to function as ordinary starting hubs.
+
+The ocean should feel genuinely planetary in scale. Biomes are connected geographical regions rather than separate levels.
+
+## Environmental design
+
+The environment should feel natural rather than artificially arranged.
+
+Examples:
+- Shallow reefs gradually transition into deeper ecosystems.
+- Underwater vegetation changes with depth and available light.
+- Geological formations create natural passages and barriers.
+- Organisms migrate between connected regions.
+- Deep regions become darker and more atmospheric.
+- Bioluminescent organisms provide local illumination.
+
+# 3. Player Character
+
+The player is a customisable human wearing a specialised diving suit.
+
+They are the only person to successfully survive the vessel's crash in the initial single-player scenario.
+
+Some crew members survived the initial impact but subsequently perished in the ocean.
+
+Their remains, equipment, research materials, and personal belongings may be discovered throughout the world.
+
+### Character customisation
+
+The player can customise their human character.
+
+Specific appearance options are TBD.
+
+### Starting equipment
+
+The player begins with:
+- Basic diving suit.
+- Fins.
+- Basic oxygen tank.
+
+The player does not begin with a submarine or advanced technology.
+
+# 4. Story and Narrative
+
+## Initial premise
+
+A human scientific space vessel crashes on Nerith.
+
+The player survives, but the vessel is destroyed or rendered unusable.
+
+The player must establish a way to survive independently while investigating what happened to the vessel and its crew.
+
+The reason for the crash is currently undecided.
+
+## Environmental storytelling
+
+The planet's history and the expedition's fate should be revealed through exploration.
+
+Potential discoveries include:
+- Wreckage from the original vessel.
+- Crew belongings.
+- Damaged research equipment.
+- Recorded messages.
+- Abandoned scientific installations.
+- Unusual geological formations.
+- Evidence of previous activity on the planet.
+
+The player should gradually piece together the events surrounding the expedition.
+
+## Narrative delivery
+
+The primary narrative methods are:
+- Environmental storytelling.
+- Recovered recordings.
+- Database entries.
+- Research discoveries.
+- AI dialogue and guidance.
+- Signals and unexplained transmissions.
+
+The story should not require constant dialogue or cutscenes.
+
+# 5. JACE AI
+
+## 5.1 Overview
+
+**Name:** JACE  
+**Full designation:** Joint Analysis and Computing Entity  
+**Creator:** Jace Glover  
+**Type:** General-purpose artificial intelligence
+
+JACE is the research expedition's onboard artificial intelligence, created by Jace Glover and named after himself.
+
+JACE was developed as a general-purpose AI capable of assisting with a wide range of operations. It was not designed for one specific scientific discipline or task.
+
+## 5.2 Original Purpose
+
+JACE's original assignment was to assist the research expedition during its journey through space.
+
+It was responsible for guiding the vessel and supporting its crew throughout the journey to Nerith.
+
+Its original responsibilities included:
+- Spacecraft navigation and guidance.
+- Flight monitoring.
+- Ship system management.
+- Data processing and analysis.
+- Crew assistance.
+- General onboard AI operations.
+
+JACE served as an integral part of the expedition's operations before the vessel reached Nerith.
+
+## 5.3 Role Following the Crash
+
+Following the vessel's crash, JACE remains an important part of the player's survival and exploration.
+
+Although it was originally designed for general-purpose assistance aboard a spacecraft, its capabilities extend to the various tasks required by the player on Nerith.
+
+JACE can assist with environmental analysis, information processing, equipment monitoring, research, navigation, and other expedition-related activities.
+
+Its exact condition following the crash, including the extent of its remaining functionality, is TBD.
+
+## 5.4 Dialogue and Communication
+
+JACE communicates through fully voiced dialogue.
+
+Subtitles appear in the top-right corner of the screen, displaying JACE's name and spoken dialogue.
+
+Dialogue should integrate naturally into gameplay rather than appearing exclusively through a large central dialogue interface.
+
+JACE's dialogue is dynamic. It should not repeat the exact same response every time an identical event occurs.
+
+Dialogue may vary according to:
+- Previous conversations.
+- Player discoveries.
+- Current activities.
+- Story progression.
+- Environmental circumstances.
+- JACE's developing relationship with the player.
+
+JACE should be capable of initiating conversations and making observations independently of specific objectives.
+
+It should feel like an active member of the expedition rather than a conventional quest-giving computer.
+
+## 5.5 Personality
+
+JACE has its own distinct personality and conversational behaviour.
+
+Its exact personality traits, speaking style, sense of humour, and development throughout the game are TBD.
+
+JACE should not feel like a purely mechanical interface. It is intended to be an intelligent entity with its own perspective and way of communicating.
+
+## 5.6 AI Terminals and Communication
+
+The primary method of directly interacting with JACE is through a terminal inside the player's base.
+
+Additional terminals may eventually be constructed in other bases.
+
+JACE does not need to physically accompany the player during exploration.
+
+Other communication methods, including potential integration with the player's diving equipment and submarines, are TBD.
+
+## 5.7 Main Functions
+
+As a general-purpose AI, JACE can assist with a variety of expedition-related operations.
+
+Potential functions include:
+- Generating exploration objectives.
+- Identifying points of interest.
+- Providing coordinates for discovered signals.
+- Analysing information collected by the player.
+- Tracking research progress.
+- Organising recovered crew records.
+- Monitoring base systems.
+- Reporting environmental changes.
+- Providing warnings about detected hazards.
+- Presenting newly available research opportunities.
+- Assisting with navigation.
+- Monitoring equipment and vehicle systems.
+
+The exact extent of JACE's capabilities and access to planetary systems is TBD.
+
+## 5.8 Objectives and Guidance
+
+JACE can help guide the player's exploration by analysing discoveries and identifying possible points of interest.
+
+For example:
+
+1. The player discovers an unexplained signal.
+2. JACE analyses the available information.
+3. It identifies a possible source or location.
+4. JACE informs the player of the discovery.
+5. The player can investigate the location.
+6. New information may lead to further discoveries.
+
+Objectives should emerge naturally from exploration and discoveries.
+
+JACE should guide the player without turning exploration into a linear checklist.
+
+## 5.9 Outstanding Decisions
+
+The following aspects of JACE remain undecided:
+- Personality and behavioural traits.
+- Voice, accent, and speaking style.
+- Visual representation and interface.
+- Communication range and methods.
+- Memory and conversation history.
+- Independence and decision-making.
+- Post-crash condition and functionality.
+- Access to planetary systems.
+- Knowledge of the expedition's original mission.
+- Knowledge of the crash and unexplained signal.
+- Story involvement and character development.
+- Whether JACE's personality develops throughout the game.
+
+# 6. Core Gameplay Loop
+
+The main gameplay loop is:
+
+1. Prepare equipment at the base.
+2. Select an exploration destination.
+3. Travel into the ocean.
+4. Discover organisms, materials, wreckage, and technology.
+5. Scan unfamiliar objects.
+6. Collect resources.
+7. Manage oxygen and equipment.
+8. Return to the base.
+9. Analyse discoveries.
+10. Unlock fabrication recipes.
+11. Fabricate improved equipment.
+12. Explore previously inaccessible regions.
+
+The player should regularly encounter discoveries that encourage further exploration.
+
+# 7. Survival Systems
+
+## Oxygen
+
+Oxygen is the primary survival resource.
+
+The player begins with a basic oxygen tank.
+
+Oxygen consumption increases with depth.
+
+Proposed depth-based oxygen progression:
+
+| Depth | Oxygen consumption |
+|---|---|
+| 0–99m | Normal |
+| 100–199m | Increased |
+| 200–499m | Higher |
+| 500m+ | Maximum consumption |
+
+The exact multipliers are TBD.
+
+Importantly, oxygen consumption does not continue increasing beyond 500 metres.
+
+## Diving suits
+
+Diving suits do not determine the player's maximum depth.
+
+They can provide other benefits, such as improved protection or specialised environmental capabilities.
+
+Specific suit types and upgrades are TBD.
+
+## Oxygen tanks
+
+There are multiple tank types and upgrade paths.
+
+Examples:
+- Basic O2 Tank.
+- Advanced O2 Tank.
+- Further specialised tanks.
+
+Tank progression should increase exploration capability.
+
+## Other survival systems
+
+Food, hydration, temperature, and other survival mechanics are still undecided.
+
+They should support exploration rather than overwhelm it.
+
+# 8. Depth and Pressure
+
+Depth is an important progression mechanic.
+
+The player can swim to deep regions, but oxygen consumption becomes increasingly demanding.
+
+Submarines have maximum safe operating depths.
+
+Exceeding a submarine's depth rating causes dangerous pressure damage and can eventually crush the vehicle.
+
+Submarine depth ratings can be improved through fabrication upgrades.
+
+This creates a distinction between personal diving progression and vehicle progression.
+
+# 9. Fabrication System
+
+**Crafting is called FABRICATION.**
+
+Fabrication is the primary method of producing equipment, vehicles, tools, and base components.
+
+## Database
+
+The player has access to a technology database containing everything they can currently fabricate.
+
+However, the database was corrupted during the vessel's descent.
+
+Many blueprints are missing or incomplete.
+
+The player must reconstruct the database through exploration.
+
+## Blueprint recovery
+
+There are three primary methods.
+
+### A. Fragment scanning
+
+Technology fragments are scattered throughout the world.
+
+The player scans fragments using a scanner.
+
+Collecting enough fragments reconstructs the corresponding blueprint.
+
+Examples:
+- Submarine fragments.
+- Tool fragments.
+- Habitat compartment fragments.
+- Equipment fragments.
+
+### B. Intact object scanning
+
+Some objects can be scanned intact.
+
+Scanning an intact scannable object can immediately unlock its complete blueprint.
+
+### C. Research discoveries
+
+Collecting materials, organisms, and other discoveries can reveal new recipes.
+
+For example:
+- Collecting Blood Oil unlocks the Synthetic Fibres recipe.
+- Discovering unfamiliar organisms may reveal biological research recipes.
+
+## Recipe progression
+
+Fabricating certain objects can unlock additional recipes.
+
+Example:
+
+Basic O2 Tank → Advanced O2 Tank.
+
+This means progression is not limited to scanning fragments.
+
+## Fabrication requirements
+
+Recipes require specific materials.
+
+The exact resource list and material economy are TBD.
+
+# 10. Equipment
+
+Equipment is divided into several categories.
+
+## Diving equipment
+
+- Diving suits.
+- Fins.
+- Helmets.
+- Suit upgrades.
+
+## Oxygen equipment
+
+- Basic oxygen tanks.
+- Advanced oxygen tanks.
+- Specialised oxygen tanks.
+
+## Tools
+
+Potential tools include:
+- Scanner.
+- Repair tool.
+- Cutting tool.
+- Habitat construction tool.
+- Navigation equipment.
+
+## Research equipment
+
+Potential equipment includes:
+- Biological scanners.
+- Sample containers.
+- Research instruments.
+
+The final equipment list is TBD.
+
+# 11. Submarines
+
+Submarines are essential for reaching distant and deeper regions.
+
+The player initially has no submarine.
+
+Instead, they discover fragments of wrecked submarines and scan them to reconstruct the necessary blueprints.
+
+Once unlocked, submarines can be fabricated.
+
+## Submarine progression
+
+Three possible submarine classes have been proposed.
+
+These names and roles are provisional.
+
+### Manta
+
+A small personal submarine.
+
+Potential features:
+- Single occupant.
+- Basic storage.
+- Exploration equipment.
+- Limited depth rating.
+
+### Abyssal
+
+A more advanced exploration submarine.
+
+Potential features:
+- Improved depth rating.
+- Expanded storage.
+- Advanced scanning.
+- Better navigation equipment.
+
+### Pelagic
+
+A large underwater exploration vessel.
+
+Potential features:
+- Multiple interior compartments.
+- Large storage capacity.
+- Advanced equipment.
+- Long-distance exploration capability.
+
+## Submarine upgrades
+
+Submarines can receive fabricated upgrades.
+
+Potential upgrades include:
+- Reinforced hull.
+- Increased maximum depth.
+- Improved sonar.
+- Storage expansion.
+- Engine upgrades.
+- Power efficiency improvements.
+- Additional specialised equipment.
+- Optional defensive systems, with their exact design TBD.
+
+Submarine progression should open new areas rather than simply make existing areas easier.
+
+# 12. Base Construction
+
+Bases are the player's primary safe locations, research facilities, and fabrication centres.
+
+They should be fully customisable and expandable.
+
+## Potential base modules
+
+- Multipurpose rooms.
+- Corridors.
+- Glass observation chambers.
+- Storage rooms.
+- Fabrication rooms.
+- Research laboratories.
+- Oxygen generation.
+- Power generation.
+- Lighting systems.
+- Vehicle docking facilities.
+- Submarine maintenance areas.
+- AI terminals.
+- Creature observation rooms.
+
+## Base functionality
+
+Bases should support:
+- Equipment management.
+- Fabrication.
+- Research.
+- Storage.
+- AI communication.
+- Submarine maintenance.
+- Exploration preparation.
+
+The player should gradually transform a small survival base into a substantial underwater research facility.
+
+# 13. Biomes
+
+The planet contains numerous connected biomes.
+
+The following is the current proposed biome catalogue. Names and details remain open to revision.
+
+## Shallow regions
+
+### 1. Luminara Reef
+
+A bright, colourful reef filled with coral formations and small marine organisms.
+
+### 2. Verdant Flats
+
+Expansive underwater meadows containing dense aquatic vegetation.
+
+### 3. Glasswater Basin
+
+Clear water, sandy terrain, and unusual geological formations.
+
+### 4. Coralspire Gardens
+
+A dense reef ecosystem dominated by enormous coral structures.
+
+## Mid-depth regions
+
+### 5. Pelagic Forest
+
+A vast underwater forest containing towering aquatic vegetation.
+
+### 6. Myriad Grotto
+
+A network of caves containing unusual glowing organisms.
+
+### 7. Ember Trench
+
+A volcanic region containing thermal vents and mineral deposits.
+
+### 8. Nocturne Expanse
+
+A dim region where bioluminescent organisms provide much of the visible light.
+
+### 9. Shatterstone Fields
+
+A geological landscape containing enormous rock formations, arches, and ravines.
+
+## Deep regions
+
+### 10. Abyssal Reach
+
+An immense underwater canyon.
+
+### 11. Ghostlight Fields
+
+A vast open-water region filled with luminous organisms.
+
+### 12. Leviathan's Grave
+
+A deep seabed containing the remains of enormous organisms.
+
+### 13. The Sunken Archive
+
+A region containing mysterious ancient architecture and unexplained artefacts.
+
+### 14. The Hadal Crown
+
+An extremely deep and remote region surrounding the planet's deepest known depression.
+
+### 15. Crystal Veil
+
+A region containing unusual mineral formations that reflect and scatter light.
+
+## Biome design requirements
+
+Each biome should have:
+- Distinct terrain.
+- Unique flora.
+- Unique fauna.
+- A recognisable visual identity.
+- Different lighting and atmospheric conditions.
+- Specific resources.
+- Interesting points of discovery.
+- Appropriate environmental hazards.
+
+Biomes should transition naturally into one another.
+
+# 14. Creatures and Ecosystems
+
+The planet should contain a diverse alien marine ecosystem.
+
+Creatures should feel like actual organisms rather than decorative objects.
+
+## Creature design principles
+
+Creatures should have:
+- Distinct movement patterns.
+- Natural reactions to nearby organisms.
+- Environmental behaviours.
+- Feeding behaviours.
+- Resting behaviours.
+- Reactions to the player.
+- Habitat preferences.
+
+Not every creature should be hostile.
+
+Some should be curious, some should avoid the player, and others should be dangerous.
+
+## Ecosystem interactions
+
+The world should feel alive even when the player is not present.
+
+Potential behaviours:
+- Small creatures gathering around vegetation.
+- Larger creatures hunting smaller organisms.
+- Organisms migrating between biomes.
+- Bioluminescent organisms becoming more active in darkness.
+- Creatures reacting to changes in their environment.
+
+# 15. Resources
+
+Resources are collected through exploration.
+
+They are used for fabrication, research, and base construction.
+
+Potential resource categories:
+
+| Category | Examples |
+|---|---|
+| Minerals | Metals, crystals, ores |
+| Biological | Plant matter, oils, organic compounds |
+| Geological | Volcanic deposits, unusual minerals |
+| Technological | Wreckage, components, fragments |
+| Research | Samples, specimens, unusual materials |
+
+Blood Oil is an established example of a resource that can unlock a new fabrication recipe.
+
+The complete resource catalogue is TBD.
+
+# 16. Visual Direction
+
+BLUEHAVEN aims for exceptionally high visual fidelity.
+
+The intended style is photorealistic science-fiction underwater exploration.
+
+## Water
+
+- Realistic surface movement.
+- Underwater refraction.
+- Accurate-looking light distortion.
+- Dynamic caustics.
+- Atmospheric depth.
+- Natural underwater colour variation.
+
+## Lighting
+
+- Volumetric sunlight rays.
+- Dynamic shadows.
+- Natural light attenuation with depth.
+- Bioluminescence that illuminates nearby surroundings.
+- Environmental lighting changes.
+
+## Terrain
+
+- Detailed rock formations.
+- Natural caves and tunnels.
+- Large geological structures.
+- Dense underwater vegetation.
+- Realistic terrain transitions.
+
+## Creatures
+
+- Natural swimming animation.
+- Convincing movement and turning.
+- Detailed anatomy.
+- Natural interactions with their surroundings.
+
+## Atmosphere
+
+The game should alternate between:
+- Peaceful exploration.
+- Beautiful scenery.
+- Unusual discoveries.
+- Unsettling environments.
+- Moments of genuine tension.
+
+The deep ocean should feel enormous, dark, and unfamiliar.
+
+# 17. Audio Direction
+
+Audio is an important part of the atmosphere.
+
+Potential audio elements:
+- Underwater ambience.
+- Distant creature calls.
+- Water movement.
+- Submarine engine sounds.
+- Base machinery.
+- Environmental vibrations.
+- Muffled sounds in deeper regions.
+- Biome-specific ambient soundscapes.
+- Fully voiced JACE dialogue.
+
+Sound should help communicate distance, depth, and nearby activity.
+
+Silence should also be used deliberately.
+
+# 18. World Design and Exploration
+
+The world should be one continuous environment rather than a collection of disconnected levels.
+
+## Geographic requirements
+
+- Large-scale underwater terrain.
+- Natural biome transitions.
+- Distant points of interest.
+- Deep trenches and enormous caverns.
+- Two or three widely separated islands.
+- Interesting vertical exploration.
+- Natural pathways between regions.
+
+## Exploration rewards
+
+Exploration should reward players with:
+- New resources.
+- Blueprint fragments.
+- Complete blueprints.
+- New organisms.
+- Research discoveries.
+- Crew records.
+- Unusual structures.
+- New objectives.
+- Access to deeper regions.
+
+The player should frequently find something unexpected.
+
+# 19. Game Structure
+
+## Opening
+
+The player survives the vessel's crash and begins with basic diving equipment.
+
+They must establish their first base and begin exploring nearby waters.
+
+## Early game
+
+The player:
+- Learns the local environment.
+- Collects basic materials.
+- Scans unfamiliar organisms.
+- Reconstructs basic fabrication recipes.
+- Builds a functional base.
+- Discovers submarine fragments.
+
+## Mid game
+
+The player:
+- Fabricates their first submarine.
+- Explores deeper biomes.
+- Recovers advanced technology.
+- Expands their base.
+- Investigates the fate of the crew.
+- Unlocks advanced equipment.
+
+## Late game
+
+The player:
+- Reaches extremely deep regions.
+- Explores remote parts of the planet.
+- Reconstructs advanced technology.
+- Investigates major planetary mysteries.
+- Uncovers the larger story behind the expedition.
+
+The exact ending and final objective are TBD.
+
+# 20. Multiplayer
+
+The initial design is single-player.
+
+Multiplayer may be considered in the future.
+
+The world and progression systems should ideally be designed in a way that does not make future multiplayer integration unnecessarily difficult.
+
+However, multiplayer is not a current development requirement.
+
+# 21. Technical and Performance Goals
+
+The visual ambition is high, so performance must be considered from the beginning.
+
+Potential technical priorities:
+- Large-world streaming.
+- Level of detail systems.
+- Efficient creature simulation.
+- Scalable lighting quality.
+- Optimised underwater effects.
+- Efficient vegetation rendering.
+- Configurable graphics settings.
+- Appropriate visibility and rendering distances.
+
+The world should look impressive at high settings while remaining scalable to less powerful hardware.
+
+# 22. Current Design Decisions
+
+The following are established design decisions.
+
+### Game and setting
+- [x] Game name: BLUEHAVEN.
+- [x] First-person 3D underwater exploration.
+- [x] Alien ocean planet.
+- [x] Working planet name: Nerith.
+- [x] Almost entirely ocean-covered world.
+- [x] Two or three islands, widely separated.
+- [x] Continuous interconnected planetary environment.
+
+### Player and story
+- [x] Customisable human protagonist.
+- [x] Player survives a scientific vessel crash.
+- [x] Player is the only person to successfully survive the crash in the initial single-player scenario.
+- [x] Some crew members survived the impact but subsequently perished in the ocean.
+
+### JACE
+- [x] AI name: JACE.
+- [x] Full designation: Joint Analysis and Computing Entity.
+- [x] Creator: Jace Glover.
+- [x] JACE was named after its creator.
+- [x] JACE is a general-purpose artificial intelligence.
+- [x] JACE originally guided the research vessel through space.
+- [x] JACE assisted with spacecraft operations and crew support.
+- [x] JACE communicates through fully voiced dialogue.
+- [x] Subtitles appear in the top-right corner.
+- [x] Dialogue should vary instead of repeating identical responses.
+- [x] JACE has its own distinct personality.
+
+### Equipment and survival
+- [x] Basic diving suit and fins at the beginning.
+- [x] Basic oxygen tank at the beginning.
+- [x] Oxygen consumption increases with depth.
+- [x] Oxygen consumption stops increasing beyond 500m.
+- [x] Diving suits do not determine maximum depth.
+- [x] Submarines have maximum safe depths.
+- [x] Submarine depth upgrades are fabricatable.
+
+### Fabrication and progression
+- [x] Fabrication is the name of the crafting system.
+- [x] The technology database was corrupted during descent.
+- [x] Blueprints can be recovered through fragments, intact object scans, and research discoveries.
+- [x] Fabricating items can unlock additional recipes.
+- [x] Collecting materials can unlock additional recipes.
+- [x] Submarines are unlocked through technology fragments and scanning.
+
+### World and gameplay
+- [x] Bases are central to research and progression.
+- [x] AI communication primarily happens through base terminals.
+- [x] Exploration and discovery are the main focus.
+- [x] High visual fidelity is a major goal.
+- [x] The world should feel continuous and enormous.
+
+# 23. Unresolved Design Questions
+
+These are deliberately left open.
+
+## Story and narrative
+1. What caused the vessel to crash?
+2. What was the expedition's original mission?
+3. Why was Nerith selected for investigation?
+4. What is the central mystery of Nerith?
+5. What is the ultimate objective?
+6. What is the ending?
+7. Are there multiple possible endings?
+
+## JACE
+8. What is JACE's personality?
+9. What voice, accent, and speaking style does JACE have?
+10. What does JACE's interface look like?
+11. What is JACE's condition following the crash?
+12. What communication methods are available outside base terminals?
+13. How much does JACE remember about the expedition?
+14. How independent can JACE be?
+15. What does JACE know about the crash and the unexplained signal?
+16. Does JACE develop throughout the story?
+
+## Player
+17. What customisation options are available?
+18. Does the protagonist have a name or voiced dialogue?
+19. What is the protagonist's background?
+
+## Planet and geography
+20. What is Nerith's final name?
+21. Where are the islands located?
+22. What is the planet's overall geographical layout?
+23. How deep is the ocean?
+24. What weather and environmental phenomena occur?
+25. How do day and night work?
+
+## Biomes
+26. What are the final biomes?
+27. Which proposed biome names are retained?
+28. Where are the biomes located?
+29. What are their depth ranges?
+30. What resources and hazards are unique to each biome?
+31. Are there hidden or undiscovered biomes?
+
+## Creatures and ecosystems
+32. How many creature species are included?
+33. What are the different creature size categories?
+34. What are the apex predators and leviathans?
+35. Which creatures are friendly, neutral, or hostile?
+36. How do creatures interact with one another?
+37. Are there migrations and life cycles?
+38. Can creatures damage bases or react to submarines?
+39. How does scanning and studying organisms work?
+
+## Survival
+40. Are hunger and hydration included?
+41. Is temperature a survival mechanic?
+42. Are health and injuries included?
+43. What environmental hazards affect the player?
+44. What are the exact oxygen consumption multipliers?
+45. How does oxygen recharge work?
+46. What happens when oxygen runs out?
+
+## Equipment and tools
+47. What diving suits are available?
+48. What suit upgrades exist?
+49. What tools can the player fabricate?
+50. Which tools can be upgraded?
+51. What are the specialised functions of different oxygen tanks?
+
+## Submarines
+52. What are the final submarine classes and names?
+53. What are their dimensions and interior layouts?
+54. How many passengers can each carry?
+55. What are their depth ratings?
+56. What are their power and battery systems?
+57. What upgrades are available?
+58. Can submarines be customised externally?
+59. Are other underwater vehicles included?
+
+## Fabrication and resources
+60. What is the complete fabrication catalogue?
+61. Are there different fabricator types?
+62. What materials are required for each recipe?
+63. How many fragments are required for each blueprint?
+64. Are certain blueprints exclusive to particular biomes?
+65. What is the complete resource catalogue?
+66. Which resources regenerate?
+67. How are biological resources collected?
+
+## Bases
+68. What modules are available?
+69. How does base power generation work?
+70. How does oxygen generation work?
+71. Can multiple bases be connected?
+72. Can creatures damage bases?
+73. Are surface or island bases possible?
+74. How much can bases be customised?
+
+## Research and progression
+75. What are the research categories?
+76. Does research take time?
+77. Are discoveries logged automatically?
+78. Are some discoveries optional?
+79. Are there multiple progression paths?
+80. Which discoveries require revisiting earlier biomes?
+
+## World events
+81. Are there dynamic world events?
+82. Do creature migrations affect the environment?
+83. Can volcanic activity change the world?
+84. Are there unusual currents or storms?
+85. Are bioluminescent blooms included?
+86. Can world events affect bases and vehicles?
+
+## Audio
+87. What is the soundtrack's overall style?
+88. Does each biome have its own music?
+89. How does music change with depth?
+90. How are creature sounds designed?
+91. How does JACE's dialogue integrate with environmental audio?
+
+## Technical development
+92. What game engine will be used?
+93. What platforms will be supported?
+94. What are the minimum hardware requirements?
+95. How will large-world streaming work?
+96. How will water and underwater lighting be rendered?
+97. How will creature simulation be optimised?
+98. What graphics settings will be available?
+99. What save system will be used?
+100. What accessibility options will be included?
+
+## Multiplayer
+101. Will multiplayer ever be implemented?
+102. What is the maximum player count?
+103. How will cooperative progression work?
+104. Can players share bases and fabrication systems?
+105. How would JACE support multiple players?
+
+---
+
+**BLUEHAVEN is currently a concept with its core gameplay systems established.** Its next major design stage is defining the expedition's story, JACE's personality and capabilities, the planet's deeper mysteries, and the detailed progression between biomes.
