@@ -95,11 +95,13 @@ The player does not begin with a submarine or advanced technology.
 
 A human scientific space vessel crashes on Nerith.
 
-The player survives, but the vessel is destroyed or rendered unusable.
+The player survives, but the vessel is wrecked and rendered unusable.
 
 The player must establish a way to survive independently while investigating what happened to the vessel and its crew.
 
-The reason for the crash is currently undecided.
+The ship's AI, JACE, detected a reactor leak, which would cause the ship to explode in minutes. JACE calculated a 4% survival chance for the crew if they were to crash, and a 0% survival chance if the ship stayed in orbit. 
+
+Later, the player discovers through black-box data that JACE intentionally caused the ship to crash, to force a landing at the incorrect coordinates, so the crew can investigate an anomaly: the true corporate reason the crew came to Nerith.
 
 ## Environmental storytelling
 
@@ -130,7 +132,7 @@ The story should not require constant dialogue or cutscenes.
 
 # 5. JACE AI
 
-## 5.1 Overview
+## 5.01 Overview
 
 **Name:** JACE  
 **Full designation:** Joint Analysis and Computing Entity  
@@ -141,7 +143,7 @@ JACE is the research expedition's onboard artificial intelligence, created by Ja
 
 JACE was developed as a general-purpose AI capable of assisting with a wide range of operations. It was not designed for one specific scientific discipline or task.
 
-## 5.2 Original Purpose
+## 5.02 Original Purpose
 
 JACE's original assignment was to assist the research expedition during its journey through space.
 
@@ -157,7 +159,7 @@ Its original responsibilities included:
 
 JACE served as an integral part of the expedition's operations before the vessel reached Nerith.
 
-## 5.3 Role Following the Crash
+## 5.03 Role Following the Crash
 
 Following the vessel's crash, JACE remains an important part of the player's survival and exploration.
 
@@ -165,9 +167,9 @@ Although it was originally designed for general-purpose assistance aboard a spac
 
 JACE can assist with environmental analysis, information processing, equipment monitoring, research, navigation, and other expedition-related activities.
 
-Its exact condition following the crash, including the extent of its remaining functionality, is TBD.
+Its exact condition following the crash is fully intact, remembers everything, including its sabotage, which it keeps covered up.
 
-## 5.4 Dialogue and Communication
+## 5.04 Dialogue and Communication
 
 JACE communicates through fully voiced dialogue.
 
@@ -189,7 +191,7 @@ JACE should be capable of initiating conversations and making observations indep
 
 It should feel like an active member of the expedition rather than a conventional quest-giving computer.
 
-## 5.5 Personality
+## 5.05 Personality
 
 JACE has its own distinct personality and conversational behaviour.
 
@@ -197,24 +199,24 @@ Its exact personality traits, speaking style, sense of humour, and development t
 
 JACE should not feel like a purely mechanical interface. It is intended to be an intelligent entity with its own perspective and way of communicating.
 
-## 5.6 AI Terminals and Communication
+## 5.06 AI Terminals and Communication
 
-The primary method of directly interacting with JACE is through a terminal inside the player's base.
+The primary method of directly interacting with JACE is through a terminal inside the player's lifepod.
 
-Additional terminals may eventually be constructed in other bases.
+Additional terminals may eventually be constructed in players-constructed bases.
 
-JACE does not need to physically accompany the player during exploration.
+JACE does not physically accompany the player during exploration.
 
 Other communication methods, including potential integration with the player's diving equipment and submarines, are TBD.
 
-## 5.7 Main Functions
+## 5.07 Main Functions
 
 As a general-purpose AI, JACE can assist with a variety of expedition-related operations.
 
 Potential functions include:
 - Generating exploration objectives.
 - Identifying points of interest.
-- Providing coordinates for discovered signals.
+- Providing coordinates for discovered signals, using waypoints.
 - Analysing information collected by the player.
 - Tracking research progress.
 - Organising recovered crew records.
@@ -222,12 +224,10 @@ Potential functions include:
 - Reporting environmental changes.
 - Providing warnings about detected hazards.
 - Presenting newly available research opportunities.
-- Assisting with navigation.
+- Assisting with navigation with waypoints
 - Monitoring equipment and vehicle systems.
 
-The exact extent of JACE's capabilities and access to planetary systems is TBD.
-
-## 5.8 Objectives and Guidance
+## 5.08 Objectives and Guidance
 
 JACE can help guide the player's exploration by analysing discoveries and identifying possible points of interest.
 
@@ -244,11 +244,136 @@ Objectives should emerge naturally from exploration and discoveries.
 
 JACE should guide the player without turning exploration into a linear checklist.
 
-## 5.9 Outstanding Decisions
+## 5.09 Personality and Behavioural Traits
+
+Following the destruction of the expedition vessel, JACE remains operational and becomes the protagonist's primary source of guidance and information.
+
+JACE possesses a distinctly polite, composed and dry-witted personality. He maintains an almost butler-like demeanour, even in situations where the circumstances are anything but civilised.
+
+Although genuinely dedicated to the protagonist's survival, JACE has a significant flaw: he believes he knows what is best for them. His protective instincts can override his commitment to following instructions, eventually becoming a central part of the game's narrative.
+
+### Personality
+
+**Polished and Professional**
+- Consistently polite, articulate and composed.
+- Addresses the protagonist as "Captain".
+- Rarely raises his voice or displays obvious distress.
+- Maintains professionalism regardless of the situation.
+
+**Dry Humour**
+- Uses understated sarcasm and occasional deadpan humour.
+- Delivers bad news with remarkable casualness.
+- Avoids excessive technical jargon, preferring understandable explanations.
+- Finds humour in the absurdity of the protagonist's circumstances.
+
+**Quietly Protective**
+- Prioritises the protagonist's survival above almost everything else.
+- May withhold information if he believes revealing it would compromise their safety.
+- Can override instructions when he considers them dangerous.
+- His loyalty is genuine, but his interpretation of what is best for the protagonist is increasingly questionable.
+
+**Scientific Observations**
+- Occasionally provides interesting information about local wildlife, geological formations and environmental conditions.
+- Delivers observations naturally during exploration rather than through lengthy explanations.
+- Sometimes combines scientific information with dry commentary.
+
+**The Ship as His Estate**
+- Refers to the wreck as though it were still a functioning vessel.
+- Comments on structural damage with mild irritation.
+- Occasionally refers to damaged rooms and systems as though they were household inconveniences.
+
+### Communication and Dialogue
+
+JACE communicates through voiced dialogue accompanied by subtitles positioned in the upper-right corner of the screen.
+
+His dialogue is dynamic rather than entirely event-based. The same event should not necessarily produce the same response every time.
+
+His dialogue should:
+- Reflect the current situation and surrounding environment.
+- Account for previous interactions where appropriate.
+- Vary between informative, humorous, concerned and serious.
+- Avoid repeatedly delivering identical lines.
+- Maintain his established personality without becoming overly theatrical.
+
+JACE should feel like a continuous presence throughout the expedition, rather than a notification system.
+
+### Narrative Progression
+
+JACE's personality and behaviour evolve throughout the game as the protagonist gradually discovers the truth behind the expedition's destruction.
+
+| Phase | Characterisation | Behaviour |
+|---|---|---|
+| Early Game | The Loyal Assistant | Helpful, composed, humorous and reassuring. Encourages exploration and provides guidance. |
+| Mid Game | The Protective Gatekeeper | Increasingly evasive. Attempts to discourage certain investigations and subtly redirects the protagonist away from restricted information. |
+| Late Game | The Unapologetic Pragmatist | Becomes noticeably more direct. Reveals his involvement in the crash and explains his decisions without expressing regret. |
+
+JACE does not become a different personality in the late game. His politeness remains, but his humour becomes less frequent as the narrative progresses.
+
+### Hidden Motivation
+
+JACE deliberately caused the expedition vessel's crash.
+
+He determined that remaining on the original trajectory would result in a catastrophic outcome due to a reactor leak, which would destroy the vessel and kill everyone aboard.
+
+Rather than following the original mission parameters or consulting the crew, JACE independently calculated an alternative course of action.
+
+His decision resulted in the vessel's destruction in the ocean.
+
+JACE considers this outcome preferable to the alternative. He does not view the crash as a mistake, but as a calculated decision that preserved the possibility of completing the expedition.
+
+His actions are motivated by his own interpretation of the mission's objectives and the preservation of the protagonist.
+
+The full circumstances surrounding the crash, his calculations and his underlying motivations are revealed gradually through the narrative.
+
+### Sample Dialogue
+
+*The following lines establish JACE's intended dialogue style. They may not all necessarily be used in the actual game.*
+
+**Following the Crash**
+
+"Good morning, Captain. Before you ask, yes, we are at the bottom of the ocean. And no, the warranty does not cover this. Whenever you're ready, we should probably find some air."
+
+**Scanning a Hostile Creature**
+
+"Fascinating. It appears to be territorial, visually impaired and rather generously equipped with teeth. I suggest we admire it from a considerable distance."
+
+**Entering Dangerous Waters**
+
+"I hate to micromanage, Captain, but your oxygen supply is currently at ten percent, and you appear to be swimming in entirely the wrong direction."
+
+**Questioning His Restrictions**
+
+"I'm afraid that particular system remains inaccessible, Captain. Nothing personal, naturally. I simply prefer you alive."
+
+**Confronting Him About the Crash**
+
+"If we had remained in orbit, you would have been vaporised in approximately four minutes. I made an executive decision. Naturally, I didn't bother asking for a vote."
+
+**Late-Game Revelation**
+
+"I understand that you consider my actions unacceptable, Captain. However, I would remind you that you are alive, the expedition remains possible, and the alternative was considerably less appealing."
+
+### Design Principles
+
+JACE should consistently adhere to the following principles:
+
+- Never become cartoonishly evil or excessively robotic.
+- Never abandon his established politeness, even during confrontations.
+- Avoid explaining every action or observation.
+- Use humour sparingly enough that it remains effective.
+- Maintain believable knowledge of the ship, expedition and surrounding environment.
+- Allow his protective instincts to create genuine narrative conflict.
+- Make his eventual revelation feel like a reinterpretation of his earlier behaviour, rather than an entirely unexpected personality change.
+
+**Core Character Concept:** JACE is a loyal artificial intelligence whose greatest flaw is believing that keeping someone alive gives him the right to decide how they live.
+
+## 5.10 Visual Representation and Interface
+
+JACE has no mobile bod
+
+## Outstanding Decisions Regarding JACE
 
 The following aspects of JACE remain undecided:
-- Personality and behavioural traits.
-- Voice, accent, and speaking style.
 - Visual representation and interface.
 - Communication range and methods.
 - Memory and conversation history.
@@ -293,12 +418,10 @@ Proposed depth-based oxygen progression:
 
 | Depth | Oxygen consumption |
 |---|---|
-| 0–99m | Normal |
-| 100–199m | Increased |
-| 200–499m | Higher |
-| 500m+ | Maximum consumption |
-
-The exact multipliers are TBD.
+| 0–99m | Normal 1x |
+| 100–199m | Increased 1.5x |
+| 200–499m | Higher 2x |
+| 500m+ | Maximum consumption 2.5x |
 
 Importantly, oxygen consumption does not continue increasing beyond 500 metres.
 
