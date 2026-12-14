@@ -367,9 +367,66 @@ JACE should consistently adhere to the following principles:
 
 **Core Character Concept:** JACE is a loyal artificial intelligence whose greatest flaw is believing that keeping someone alive gives him the right to decide how they live.
 
-## 5.10 Visual Representation and Interface
+## 5.10 Physical Appearance
 
-JACE has no mobile bod
+JACE does not possess a humanoid body. Instead, he is represented by a compact, stationary terminal consisting of a short white pedestal supporting a dark, rounded housing, with a distinctive spherical optical unit mounted on top.
+
+### Overall Structure
+
+JACE's terminal has a clean, compact and minimalist design. Its proportions are relatively small, with a low, flat base supporting a short central pedestal. The pedestal connects directly to a smooth, dark housing, which supports the spherical eye above it.
+
+The terminal has no arms, legs or other humanoid features. Its appearance is entirely that of an advanced piece of expedition hardware.
+
+### Base and Pedestal
+
+The terminal rests on a flat, circular white base with softly rounded edges. A short white pedestal rises from its centre, forming the connection between the base and the main housing.
+
+Both components have a smooth, clean finish, with minimal visible seams or mechanical detailing.
+
+### Main Housing
+
+The main housing is a compact, dark, rounded structure positioned above the pedestal. Its shape is smooth and slightly domed, with a polished, carefully manufactured appearance.
+
+A narrow orange-yellow stripe wraps horizontally around the housing, following its curved surface. This stripe is a permanent design feature and provides JACE with a distinctive visual accent.
+
+### Spherical Optical Unit
+
+The most recognisable feature of JACE's terminal is its large, glassy spherical eye, double the size of a fist, mounted directly above the main housing.
+
+The sphere has a transparent outer surface with a dark camera-like optical mechanism visible inside. Its internal components give the impression of a mechanical eye rather than a conventional camera lens.
+
+The sphere is mounted on a mechanism that allows it to rotate and swivel independently of the housing. It tracks nearby individuals whenever they are within its direct line of sight, smoothly following their movements and turning towards whoever is speaking.
+
+The eye can track individuals through glass and may continue moving even when the terminal itself is unpowered.
+
+During normal operation, the optical unit emits a subtle blue illumination.
+
+### Colour Scheme and Materials
+
+| Component | Appearance | Colour |
+|---|---|---|
+| Base and pedestal | Smooth, matte white | #F0F0ED |
+| Main housing | Dark, rounded casing | #25282D |
+| Accent stripe | Narrow orange-yellow band | #D99A38 |
+| Spherical eye | Glossy, transparent glass with dark internal components | #101820 |
+| Optical illumination | Subtle blue glow | #A9C9D8 |
+| Alert indicator | Small red status light | #C94B48 |
+
+### Status Indicators
+
+A small indicator light communicates JACE's current status.
+
+- **Blue:** Normal operation.
+- **Red:** New alerts or unread messages.
+- **Visual Corruption:** Damaged or malfunctioning terminals may display distorted imagery, flickering illumination or fragmented visuals across the central eye.
+
+The orange-yellow stripe remains a permanent physical feature and does not change colour with the terminal's status.
+
+### Physical Limitations
+
+JACE's terminal units are stationary and cannot move independently. His intelligence is distributed beyond any single terminal, allowing him to communicate through multiple hardware nodes.
+
+Despite having no humanoid form, the independently moving spherical eye gives JACE a noticeable physical presence. Its ability to follow people makes it immediately apparent when he is observing someone.
 
 ## Outstanding Decisions Regarding JACE
 
