@@ -428,19 +428,16 @@ JACE's terminal units are stationary and cannot move independently. His intellig
 
 Despite having no humanoid form, the independently moving spherical eye gives JACE a noticeable physical presence. Its ability to follow people makes it immediately apparent when he is observing someone.
 
-## Outstanding Decisions Regarding JACE
+## 5.11 Communication
 
-The following aspects of JACE remain undecided:
-- Visual representation and interface.
-- Communication range and methods.
-- Memory and conversation history.
-- Independence and decision-making.
-- Post-crash condition and functionality.
-- Access to planetary systems.
-- Knowledge of the expedition's original mission.
-- Knowledge of the crash and unexplained signal.
-- Story involvement and character development.
-- Whether JACE's personality develops throughout the game.
+### Terminals
+In bases, or in the player's lifepod, there are terminals at which JACE can speak to you. If there are intercepted radio signals, JACE will tell you, and at a JACE terminal you can listen to the radio signals.
+
+### While exploring
+JACE can communicate through the player's handheld device. As you swim around Nerith's massive map, JACE might find it appropriate to tell you something, and you will hear JACE's dialogue, along with the subtitles at the top right.
+
+### Range
+The range does not matter. Anywhere on Nerith you will be able to hear JACE.
 
 # 6. Core Gameplay Loop
 
