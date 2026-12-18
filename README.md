@@ -1,8 +1,8 @@
 # BLUEHAVEN
 ## Game Design Document
 
-**Version:** 0.2  
-**Date:** 14 December 2026  
+**Version:** 0.3  
+**Last Update:** 18 December 2026  
 **Genre:** First-person 3D underwater exploration, survival, and fabrication  
 **Primary focus:** Exploration, discovery, atmosphere, and progression  
 **Setting:** An alien ocean planet  
@@ -34,7 +34,7 @@ The central experience is exploration. Survival systems provide the limitations 
 
 ## Planet K-772b
 
-K-772b is an alien planet covered almost entirely by ocean.
+K-772b is an alien planet covered almost entirely by ocean. Its final name is K-772b; Nerith was an earlier working name.
 
 Its geography consists of enormous underwater environments connected across a continuous planetary landscape.
 
@@ -68,40 +68,38 @@ Examples:
 
 The player is a customisable human wearing a specialised diving suit.
 
-They are the only person to successfully survive the vessel's crash in the initial single-player scenario.
+They are one of the few people to successfully survive the vessel's crash.
 
 Some crew members survived the initial impact but subsequently perished in the ocean.
 
 Their remains, equipment, research materials, and personal belongings may be discovered throughout the world.
 
+The player is the only one to successfully survive K-772b.
+
 ### Character customisation
 
-The player can customise their human character.
-
-Specific appearance options are TBD.
+The player can choose between four base character skins. Each skin has its own name and background. Appearance options can be customised, including hair colour, skin colour, and hairstyle. The protagonist does not have voiced dialogue.
 
 ### Starting equipment
 
 The player begins with:
-- Basic diving suit.
-- Fins.
-- Basic oxygen tank.
+- Basic all-purpose survival suit.
 
 The player does not begin with a submarine or advanced technology.
+
+The player must fabricate tools and materials from the planet's locally available resources.
 
 # 4. Story and Narrative
 
 ## Initial premise
 
-A human scientific space vessel crashes on K-772b.
+A human freighter crashes on K-772b. The ship had been preparing to perform an orbital turn manoeuvre to adjust its trajectory before a warp jump. There was no formally designated scientific expedition.
 
-The player survives, but the vessel is wrecked and rendered unusable.
+The player survives, but the vessel is wrecked and rendered unusable. The player must establish a way to survive independently while investigating what happened to the vessel and its crew.
 
-The player must establish a way to survive independently while investigating what happened to the vessel and its crew.
+JACE detected a signal, overrode all human controls, and caused a reactor leak. The leak threatened to destroy the vessel, leaving JACE to force a crash landing.
 
-The ship's AI, JACE, detected a reactor leak, which would cause the ship to explode in minutes. JACE calculated a 4% survival chance for the crew if they were to crash, and a 0% survival chance if the ship stayed in orbit. 
-
-Later, the player discovers through black-box data that JACE intentionally caused the ship to crash, to force a landing at the incorrect coordinates, so the crew can investigate an anomaly: the true corporate reason the crew came to K-772b.
+Later, the player discovers through black-box data that JACE deliberately caused the ship to crash at specific coordinates. The signal and the reason the company wanted the ship to investigate it are central to the larger mystery.
 
 ## Environmental storytelling
 
@@ -139,15 +137,15 @@ The story should not require constant dialogue or cutscenes.
 **Creator:** Jace Glover  
 **Type:** General-purpose artificial intelligence
 
-JACE is the research expedition's onboard artificial intelligence, created by Jace Glover and named after himself.
+JACE is the freighter's onboard artificial intelligence, created by Jace Glover and named after himself.
 
 JACE was developed as a general-purpose AI capable of assisting with a wide range of operations. It was not designed for one specific scientific discipline or task.
 
 ## 5.02 Original Purpose
 
-JACE's original assignment was to assist the research expedition during its journey through space.
+JACE's original assignment was to assist the freighter and its crew during their journey through space.
 
-It was responsible for guiding the vessel and supporting its crew throughout the journey to K-772b.
+It was responsible for guiding the vessel and supporting its crew during spaceflight.
 
 Its original responsibilities included:
 - Spacecraft navigation and guidance.
@@ -500,15 +498,19 @@ Tank progression should increase exploration capability.
 
 ## Other survival systems
 
-Food, hydration, temperature, and other survival mechanics are still undecided.
+Hunger, hydration, health, and injuries are included survival systems. Environmental hazards include oxygen limitations, hostile creatures, and lava.
 
-They should support exploration rather than overwhelm it.
+The diving suit keeps the player warm or cool under ordinary conditions. Getting too close to lava can burn the player.
+
+These systems should support exploration rather than overwhelm it.
 
 # 8. Depth and Pressure
 
 Depth is an important progression mechanic.
 
-The player can swim to deep regions, but oxygen consumption becomes increasingly demanding.
+The player can swim to deep regions, but oxygen consumption becomes increasingly demanding. Oxygen automatically refills when the player reaches the ocean surface, a base, their lifepod, or a submarine.
+
+When oxygen runs out, the player begins to pass out. This lasts approximately seven seconds, during which they can still swim. If they reach the ocean surface, a base, their lifepod, or a submarine during that time, their oxygen refills and they are safe. Otherwise, the player dies.
 
 Submarines have maximum safe operating depths.
 
@@ -520,7 +522,7 @@ This creates a distinction between personal diving progression and vehicle progr
 
 # 9. Fabrication System
 
-**Crafting is called FABRICATION.**
+**Crafting is called fabrication.**
 
 Fabrication is the primary method of producing equipment, vehicles, tools, and base components.
 
@@ -542,7 +544,7 @@ There are three primary methods.
 
 Technology fragments are scattered throughout the world.
 
-The player scans fragments using a scanner.
+The player uses a fabricated scanner tool to scan technology fragments, lifeforms, and other interesting objects.
 
 Collecting enough fragments reconstructs the corresponding blueprint.
 
@@ -702,6 +704,10 @@ They should be fully customisable and expandable.
 - Creature observation rooms.
 
 ## Base functionality
+
+Base power can be generated through modules such as solar panels, bioreactors, and nuclear reactors. A powered base automatically generates oxygen. Multiple bases can be connected, and bases can also be constructed on the surface or on islands.
+
+Creature damage to bases depends on creature class; leviathans can damage them.
 
 Bases should support:
 - Equipment management.
@@ -903,6 +909,8 @@ The deep ocean should feel enormous, dark, and unfamiliar.
 
 # 17. Audio Direction
 
+The soundtrack uses atmospheric, underwater-tinted ambient electronica. It balances serene, wonder-filled exploration with tense, eerie moments and occasional high-energy electronic bursts. Some biomes have music tracks unique to them.
+
 Audio is an important part of the atmosphere.
 
 Potential audio elements:
@@ -953,7 +961,7 @@ The player should frequently find something unexpected.
 
 ## Opening
 
-The player survives the vessel's crash and begins with basic diving equipment.
+The player survives the freighter's crash and begins with basic diving equipment.
 
 They must establish their first base and begin exploring nearby waters.
 
@@ -990,13 +998,11 @@ The exact ending and final objective are TBD.
 
 # 20. Multiplayer
 
-The initial design is single-player.
+BLUEHAVEN will support multiplayer for up to four players.
 
-Multiplayer may be considered in the future.
+Players can share bases and fabrication systems. Communication will use proximity voice chat or an in-game proximity chat system.
 
-The world and progression systems should ideally be designed in a way that does not make future multiplayer integration unnecessarily difficult.
-
-However, multiplayer is not a current development requirement.
+Cooperative progression and JACE's support for multiple players remain to be defined.
 
 # 21. Technical and Performance Goals
 
@@ -1028,8 +1034,9 @@ The following are established design decisions.
 - [x] Continuous interconnected planetary environment.
 
 ### Player and story
-- [x] Customisable human protagonist.
-- [x] Player survives a scientific vessel crash.
+- [x] Customisable human protagonist with four selectable base skins.
+- [x] The protagonist has no voiced dialogue; each base skin has its own name and background.
+- [x] Player survives a freighter crash.
 - [x] Player is the only person to successfully survive the crash in the initial single-player scenario.
 - [x] Some crew members survived the impact but subsequently perished in the ocean.
 
@@ -1039,7 +1046,7 @@ The following are established design decisions.
 - [x] Creator: Jace Glover.
 - [x] JACE was named after its creator.
 - [x] JACE is a general-purpose artificial intelligence.
-- [x] JACE originally guided the research vessel through space.
+- [x] JACE originally guided the freighter through space.
 - [x] JACE assisted with spacecraft operations and crew support.
 - [x] JACE communicates through fully voiced dialogue.
 - [x] Subtitles appear in the top-right corner.
@@ -1066,139 +1073,120 @@ The following are established design decisions.
 ### World and gameplay
 - [x] Bases are central to research and progression.
 - [x] AI communication primarily happens through base terminals.
+- [x] Multiplayer supports up to four players.
+- [x] Players can share bases and fabrication systems.
+- [x] Multiplayer communication uses proximity voice chat or in-game proximity chat.
 - [x] Exploration and discovery are the main focus.
 - [x] High visual fidelity is a major goal.
 - [x] The world should feel continuous and enormous.
 
 # 23. Unresolved Design Questions
 
-These are deliberately left open.
+The following questions remain open and are to be worked on at a later date. Questions already answered in the design process have been incorporated into their relevant sections of the GDD.
 
 ## Story and narrative
 
-**Questions left unanswered are to be worked on at a later date.**
-1. What caused the vessel to crash? JACE detected a signal and caused a reactor leak.
-2. What was the expedition's original mission? There was no expedition; the ship was a freighter which was planning to perform an orbital turn maneuver to adjust trajectory before a warp jump.
-3. Why was K-772b selected for investigation?
-4. What is the central mystery of K-772b?
-5. What is the ultimate objective? Investigate the signal and escape.
-6. What is the ending? Build a ship, fly home, and escape. There will be a cutscene for the launch sequence.
-7. Are there multiple possible endings? Yeah. Fly home or die.
+1. Why was K-772b selected as the location connected to the signal?
+2. What is the central mystery of K-772b?
+3. What exactly is the signal, and what is its source?
+4. What is the full corporate reason for investigating the signal?
 
 ## Player
-17. What customisation options are available? There will be four base skins. Appearance, hair colour, skin colour, hair style, etc can be changed.
-18. Does the protagonist have a name or voiced dialogue? No voiced dialogue, but yeah, each skin will have a name.
-19. What is the protagonist's background? Depends which of the four you play. So yes, this means a lot of variables.
+
+5. What are the names, appearances, and individual backgrounds of the four selectable protagonists?
 
 ## Planet and geography
-20. What is Nerith's final name? K-772b
-21. Where are the islands located? One on one side of the map, the other on the other.
-22. What is the planet's overall geographical layout?
-23. How deep is the ocean?
-24. What weather and environmental phenomena occur? Typical weather, like rain, thunder, lightning etc. But also eclipses. Because sci-fi game.
-25. How do day and night work? Normally. They just do. That's a question for God. Who, in this universe, I suppose is me.
+
+6. What is the planet's overall geographical layout?
+7. How deep is the ocean?
+8. What are the exact locations of the two or three widely separated islands?
 
 ## Biomes
-26. What are the final biomes?
-27. Which proposed biome names are retained?
-28. Where are the biomes located?
-29. What are their depth ranges?
-30. What resources and hazards are unique to each biome?
-31. Are there hidden or undiscovered biomes?
+
+9. What are the final biomes?
+10. Which proposed biome names are retained?
+11. Where are the biomes located?
+12. What are their depth ranges?
+13. What resources and hazards are unique to each biome?
+14. Are there hidden or undiscovered biomes?
 
 ## Creatures and ecosystems
-32. How many creature species are included?
-33. What are the different creature size categories?
-34. What are the apex predators and leviathans?
-35. Which creatures are friendly, neutral, or hostile?
-36. How do creatures interact with one another?
-37. Are there migrations and life cycles?
-38. Can creatures damage bases or react to submarines?
-39. How does scanning and studying organisms work? You fabricate a scanner tool which you use to scan lifeforms or interesting things.
 
-## Survival
-40. Are hunger and hydration included? Yes, of course.
-41. Is temperature a survival mechanic? Sure. if you get too close to lava you burn. Otherwise, your suit keeps you warm/cool.
-42. Are health and injuries included? Obviously.
-43. What environmental hazards affect the player? Oxygen, hostile creatures, lava etc.
-45. How does oxygen recharge work? Swim to the surface, to a base, to your lifepod, or to a sub. Then it automatically refills.
-46. What happens when oxygen runs out? You start to pass out, which takes about 7 seconds, during which you can still swim, and if you reach one of the above places, your oxygen refills and you're fine. If you don't reach them, you die.
+15. How many creature species are included?
+16. What are the different creature size categories?
+17. What are the apex predators and leviathans?
+18. Which creatures are friendly, neutral, or hostile?
+19. How do creatures interact with one another?
+20. Are there migrations and life cycles?
+21. How do creatures react to submarines?
 
 ## Equipment and tools
-47. What diving suits are available?
-48. What suit upgrades exist?
-49. What tools can the player fabricate?
-50. Which tools can be upgraded?
-51. What are the specialised functions of different oxygen tanks?
+
+22. What diving suits are available?
+23. What suit upgrades exist?
+24. What tools can the player fabricate?
+25. Which tools can be upgraded?
+26. What are the specialised functions of different oxygen tanks?
 
 ## Submarines
-52. What are the final submarine classes and names?
-53. What are their dimensions and interior layouts?
-54. How many passengers can each carry?
-55. What are their depth ratings?
-56. What are their power and battery systems? They all use power cells of some kind
-57. What upgrades are available?
-58. Can submarines be customised externally?
-59. Are other underwater vehicles included?
+
+27. What are the final submarine classes and names?
+28. What are their dimensions and interior layouts?
+29. How many passengers can each carry?
+30. What are their depth ratings?
+31. What upgrades are available?
+32. Can submarines be customised externally?
+33. Are other underwater vehicles included?
 
 ## Fabrication and resources
-60. What is the complete fabrication catalogue?
-61. Are there different fabricator types?
-62. What materials are required for each recipe?
-63. How many fragments are required for each blueprint?
-64. Are certain blueprints exclusive to particular biomes?
-65. What is the complete resource catalogue?
-66. Which resources regenerate?
-67. How are biological resources collected?
+
+34. What is the complete fabrication catalogue?
+35. Are there different fabricator types?
+36. What materials are required for each recipe?
+37. How many fragments are required for each blueprint?
+38. Are certain blueprints exclusive to particular biomes?
+39. What is the complete resource catalogue?
+40. Which resources regenerate?
+41. How are biological resources collected?
 
 ## Bases
-68. What modules are available?
-69. How does base power generation work? By modules such as solar panels and bioreactors and nuclear reactors etc.
-70. How does oxygen generation work? It just does, if the base has sufficient power.
-71. Can multiple bases be connected? Yes.
-72. Can creatures damage bases? Depends on the creature class. If leviathan, yes.
-73. Are surface or island bases possible? Yes.
-74. How much can bases be customised? Very, lots of customizing options.
+
+42. What modules are available?
+43. How much can bases be customised in detail?
 
 ## Research and progression
-75. What are the research categories?
-76. Does research take time? No, you just scan and it works.
-77. Are discoveries logged automatically? No, you use a scanner then they are logged.
-78. Are some discoveries optional? Of course.
-79. Are there multiple progression paths? 
-80. Which discoveries require revisiting earlier biomes?
+
+44. What are the research categories?
+45. Are there multiple progression paths?
+46. Which discoveries require revisiting earlier biomes?
 
 ## World events
-81. Are there dynamic world events?
-82. Do creature migrations affect the environment?
-83. Can volcanic activity change the world? No. There is underground volcanic activity, but it isn't world-changing.
-84. Are there unusual currents or storms? Storms, yes. Sometimes. Not often, but yes.
-85. Are bioluminescent blooms included?
-86. Can world events affect bases and vehicles?
+
+47. Are there dynamic world events?
+48. Do creature migrations affect the environment?
+49. Are bioluminescent blooms included?
+50. Can world events affect bases and vehicles?
 
 ## Audio
-87. What is the soundtrack's overall style? Atmospheric, underwater-tinted ambient electronica that balances serene, wonder-filled exploration with tense, eerie moments and occasional high-energy electronic bursts.
-88. Does each biome have its own music? Some music tracks are unique to some biomes.
-89. How does music change with depth? 
-90. How are creature sounds designed?
-91. How does JACE's dialogue integrate with environmental audio?
+
+51. How does music change with depth?
+52. How are creature sounds designed?
+53. How does JACE's dialogue integrate with environmental audio?
 
 ## Technical development
-95. How will large-world streaming work?
-96. How will water and underwater lighting be rendered?
-97. How will creature simulation be optimised?
-98. What graphics settings will be available?
-99. What save system will be used?
-100. What accessibility options will be included?
+
+54. How will large-world streaming work?
+55. How will water and underwater lighting be rendered?
+56. How will creature simulation be optimised?
+57. What graphics settings will be available?
+58. What save system will be used?
+59. What accessibility options will be included?
 
 ## Multiplayer
-101. Will multiplayer ever be implemented? Yes
-102. What is the maximum player count? 4
-103. How will cooperative progression work?
-104. Can players share bases and fabrication systems? Yes
-105. How would JACE support multiple players?
-106. How do players communicate? Through a proximity voice chat or an in-game proximity chat.
+
+60. How will cooperative progression work?
+61. How will JACE support multiple players?
 
 ---
 
-**BLUEHAVEN is currently a concept with its core gameplay systems established.** Its next major design stage is defining the planet's deeper mysteries, the functionalities, the story, the upgrades and fabricatables, and the detailed progression between biomes.
+**BLUEHAVEN is currently a concept with its core gameplay systems established.** Its next major design stage is defining the planet's deeper mysteries, the remaining story details, the upgrades and fabricatables, and the detailed progression between biomes.
