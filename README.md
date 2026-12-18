@@ -6,7 +6,7 @@
 **Genre:** First-person 3D underwater exploration, survival, and fabrication  
 **Primary focus:** Exploration, discovery, atmosphere, and progression  
 **Setting:** An alien ocean planet  
-**Working planet name:** Nerith  
+**Working planet name:** K-772b  
 **Target experience:** A vast, mysterious, visually stunning underwater world.
 
 ---
@@ -32,9 +32,9 @@ The central experience is exploration. Survival systems provide the limitations 
 
 # 2. Setting
 
-## Planet Nerith
+## Planet K-772b
 
-Nerith is an alien planet covered almost entirely by ocean.
+K-772b is an alien planet covered almost entirely by ocean.
 
 Its geography consists of enormous underwater environments connected across a continuous planetary landscape.
 
@@ -93,7 +93,7 @@ The player does not begin with a submarine or advanced technology.
 
 ## Initial premise
 
-A human scientific space vessel crashes on Nerith.
+A human scientific space vessel crashes on K-772b.
 
 The player survives, but the vessel is wrecked and rendered unusable.
 
@@ -101,7 +101,7 @@ The player must establish a way to survive independently while investigating wha
 
 The ship's AI, JACE, detected a reactor leak, which would cause the ship to explode in minutes. JACE calculated a 4% survival chance for the crew if they were to crash, and a 0% survival chance if the ship stayed in orbit. 
 
-Later, the player discovers through black-box data that JACE intentionally caused the ship to crash, to force a landing at the incorrect coordinates, so the crew can investigate an anomaly: the true corporate reason the crew came to Nerith.
+Later, the player discovers through black-box data that JACE intentionally caused the ship to crash, to force a landing at the incorrect coordinates, so the crew can investigate an anomaly: the true corporate reason the crew came to K-772b.
 
 ## Environmental storytelling
 
@@ -147,7 +147,7 @@ JACE was developed as a general-purpose AI capable of assisting with a wide rang
 
 JACE's original assignment was to assist the research expedition during its journey through space.
 
-It was responsible for guiding the vessel and supporting its crew throughout the journey to Nerith.
+It was responsible for guiding the vessel and supporting its crew throughout the journey to K-772b.
 
 Its original responsibilities included:
 - Spacecraft navigation and guidance.
@@ -157,13 +157,13 @@ Its original responsibilities included:
 - Crew assistance.
 - General onboard AI operations.
 
-JACE served as an integral part of the expedition's operations before the vessel reached Nerith.
+JACE served as an integral part of the expedition's operations before the vessel reached K-772b.
 
 ## 5.03 Role Following the Crash
 
 Following the vessel's crash, JACE remains an important part of the player's survival and exploration.
 
-Although it was originally designed for general-purpose assistance aboard a spacecraft, its capabilities extend to the various tasks required by the player on Nerith.
+Although it was originally designed for general-purpose assistance aboard a spacecraft, its capabilities extend to the various tasks required by the player on K-772b.
 
 JACE can assist with environmental analysis, information processing, equipment monitoring, research, navigation, and other expedition-related activities.
 
@@ -434,10 +434,10 @@ Despite having no humanoid form, the independently moving spherical eye gives JA
 In bases, or in the player's lifepod, there are terminals at which JACE can speak to you. If there are intercepted radio signals, JACE will tell you, and at a JACE terminal you can listen to the radio signals.
 
 ### While exploring
-JACE can communicate through the player's handheld device. As you swim around Nerith's massive map, JACE might find it appropriate to tell you something, and you will hear JACE's dialogue, along with the subtitles at the top right.
+JACE can communicate through the player's handheld device. As you swim around K-772b's massive map, JACE might find it appropriate to tell you something, and you will hear JACE's dialogue, along with the subtitles at the top right.
 
 ### Range
-The range does not matter. Anywhere on Nerith you will be able to hear JACE.
+The range does not matter. Anywhere on K-772b you will be able to hear JACE.
 
 # 6. Core Gameplay Loop
 
@@ -1022,7 +1022,7 @@ The following are established design decisions.
 - [x] Game name: BLUEHAVEN.
 - [x] First-person 3D underwater exploration.
 - [x] Alien ocean planet.
-- [x] Working planet name: Nerith.
+- [x] Working planet name: K-772b.
 - [x] Almost entirely ocean-covered world.
 - [x] Two or three islands, widely separated.
 - [x] Continuous interconnected planetary environment.
@@ -1075,37 +1075,28 @@ The following are established design decisions.
 These are deliberately left open.
 
 ## Story and narrative
-1. What caused the vessel to crash?
-2. What was the expedition's original mission?
-3. Why was Nerith selected for investigation?
-4. What is the central mystery of Nerith?
-5. What is the ultimate objective?
-6. What is the ending?
-7. Are there multiple possible endings?
 
-## JACE
-8. What is JACE's personality?
-9. What voice, accent, and speaking style does JACE have?
-10. What does JACE's interface look like?
-11. What is JACE's condition following the crash?
-12. What communication methods are available outside base terminals?
-13. How much does JACE remember about the expedition?
-14. How independent can JACE be?
-15. What does JACE know about the crash and the unexplained signal?
-16. Does JACE develop throughout the story?
+**Questions left unanswered are to be worked on at a later date.**
+1. What caused the vessel to crash? JACE detected a signal and caused a reactor leak.
+2. What was the expedition's original mission? There was no expedition; the ship was a freighter which was planning to perform an orbital turn maneuver to adjust trajectory before a warp jump.
+3. Why was K-772b selected for investigation?
+4. What is the central mystery of K-772b?
+5. What is the ultimate objective? Investigate the signal and escape.
+6. What is the ending? Build a ship, fly home, and escape. There will be a cutscene for the launch sequence.
+7. Are there multiple possible endings? Yeah. Fly home or die.
 
 ## Player
-17. What customisation options are available?
-18. Does the protagonist have a name or voiced dialogue?
-19. What is the protagonist's background?
+17. What customisation options are available? There will be four base skins. Appearance, hair colour, skin colour, hair style, etc can be changed.
+18. Does the protagonist have a name or voiced dialogue? No voiced dialogue, but yeah, each skin will have a name.
+19. What is the protagonist's background? Depends which of the four you play. So yes, this means a lot of variables.
 
 ## Planet and geography
-20. What is Nerith's final name?
-21. Where are the islands located?
+20. What is Nerith's final name? K-772b
+21. Where are the islands located? One on one side of the map, the other on the other.
 22. What is the planet's overall geographical layout?
 23. How deep is the ocean?
-24. What weather and environmental phenomena occur?
-25. How do day and night work?
+24. What weather and environmental phenomena occur? Typical weather, like rain, thunder, lightning etc. But also eclipses. Because sci-fi game.
+25. How do day and night work? Normally. They just do. That's a question for God. Who, in this universe, I suppose is me.
 
 ## Biomes
 26. What are the final biomes?
@@ -1123,16 +1114,15 @@ These are deliberately left open.
 36. How do creatures interact with one another?
 37. Are there migrations and life cycles?
 38. Can creatures damage bases or react to submarines?
-39. How does scanning and studying organisms work?
+39. How does scanning and studying organisms work? You fabricate a scanner tool which you use to scan lifeforms or interesting things.
 
 ## Survival
-40. Are hunger and hydration included?
-41. Is temperature a survival mechanic?
-42. Are health and injuries included?
-43. What environmental hazards affect the player?
-44. What are the exact oxygen consumption multipliers?
-45. How does oxygen recharge work?
-46. What happens when oxygen runs out?
+40. Are hunger and hydration included? Yes, of course.
+41. Is temperature a survival mechanic? Sure. if you get too close to lava you burn. Otherwise, your suit keeps you warm/cool.
+42. Are health and injuries included? Obviously.
+43. What environmental hazards affect the player? Oxygen, hostile creatures, lava etc.
+45. How does oxygen recharge work? Swim to the surface, to a base, to your lifepod, or to a sub. Then it automatically refills.
+46. What happens when oxygen runs out? You start to pass out, which takes about 7 seconds, during which you can still swim, and if you reach one of the above places, your oxygen refills and you're fine. If you don't reach them, you die.
 
 ## Equipment and tools
 47. What diving suits are available?
@@ -1146,7 +1136,7 @@ These are deliberately left open.
 53. What are their dimensions and interior layouts?
 54. How many passengers can each carry?
 55. What are their depth ratings?
-56. What are their power and battery systems?
+56. What are their power and battery systems? They all use power cells of some kind
 57. What upgrades are available?
 58. Can submarines be customised externally?
 59. Are other underwater vehicles included?
@@ -1163,40 +1153,37 @@ These are deliberately left open.
 
 ## Bases
 68. What modules are available?
-69. How does base power generation work?
-70. How does oxygen generation work?
-71. Can multiple bases be connected?
-72. Can creatures damage bases?
-73. Are surface or island bases possible?
-74. How much can bases be customised?
+69. How does base power generation work? By modules such as solar panels and bioreactors and nuclear reactors etc.
+70. How does oxygen generation work? It just does, if the base has sufficient power.
+71. Can multiple bases be connected? Yes.
+72. Can creatures damage bases? Depends on the creature class. If leviathan, yes.
+73. Are surface or island bases possible? Yes.
+74. How much can bases be customised? Very, lots of customizing options.
 
 ## Research and progression
 75. What are the research categories?
-76. Does research take time?
-77. Are discoveries logged automatically?
-78. Are some discoveries optional?
-79. Are there multiple progression paths?
+76. Does research take time? No, you just scan and it works.
+77. Are discoveries logged automatically? No, you use a scanner then they are logged.
+78. Are some discoveries optional? Of course.
+79. Are there multiple progression paths? 
 80. Which discoveries require revisiting earlier biomes?
 
 ## World events
 81. Are there dynamic world events?
 82. Do creature migrations affect the environment?
-83. Can volcanic activity change the world?
-84. Are there unusual currents or storms?
+83. Can volcanic activity change the world? No. There is underground volcanic activity, but it isn't world-changing.
+84. Are there unusual currents or storms? Storms, yes. Sometimes. Not often, but yes.
 85. Are bioluminescent blooms included?
 86. Can world events affect bases and vehicles?
 
 ## Audio
-87. What is the soundtrack's overall style?
-88. Does each biome have its own music?
-89. How does music change with depth?
+87. What is the soundtrack's overall style? Atmospheric, underwater-tinted ambient electronica that balances serene, wonder-filled exploration with tense, eerie moments and occasional high-energy electronic bursts.
+88. Does each biome have its own music? Some music tracks are unique to some biomes.
+89. How does music change with depth? 
 90. How are creature sounds designed?
 91. How does JACE's dialogue integrate with environmental audio?
 
 ## Technical development
-92. What game engine will be used?
-93. What platforms will be supported?
-94. What are the minimum hardware requirements?
 95. How will large-world streaming work?
 96. How will water and underwater lighting be rendered?
 97. How will creature simulation be optimised?
@@ -1205,12 +1192,13 @@ These are deliberately left open.
 100. What accessibility options will be included?
 
 ## Multiplayer
-101. Will multiplayer ever be implemented?
-102. What is the maximum player count?
+101. Will multiplayer ever be implemented? Yes
+102. What is the maximum player count? 4
 103. How will cooperative progression work?
-104. Can players share bases and fabrication systems?
+104. Can players share bases and fabrication systems? Yes
 105. How would JACE support multiple players?
+106. How do players communicate? Through a proximity voice chat or an in-game proximity chat.
 
 ---
 
-**BLUEHAVEN is currently a concept with its core gameplay systems established.** Its next major design stage is defining the expedition's story, JACE's personality and capabilities, the planet's deeper mysteries, and the detailed progression between biomes.
+**BLUEHAVEN is currently a concept with its core gameplay systems established.** Its next major design stage is defining the planet's deeper mysteries, the functionalities, the story, the upgrades and fabricatables, and the detailed progression between biomes.
