@@ -6,7 +6,7 @@
 **Genre:** First-person 3D underwater exploration, survival, and fabrication  
 **Primary focus:** Exploration, discovery, atmosphere, and progression  
 **Setting:** An alien ocean planet  
-**Working planet name:** K-772b  
+**Planet name:** K-772b  
 **Target experience:** A vast, mysterious, visually stunning underwater world.
 
 ---
