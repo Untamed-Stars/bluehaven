@@ -15,7 +15,7 @@
 
 BLUEHAVEN is a first-person underwater exploration and survival game set on an almost entirely ocean-covered alien planet.
 
-The player is a human survivor of a crashed scientific space vessel. Stranded beneath the waves, they must explore an unfamiliar ecosystem, recover lost technology, establish underwater bases, and gradually reconstruct the technology needed to survive.
+The player is a human survivor of a crashed cargo space vessel, called the Sunray. Stranded beneath K-772b's waves, they must explore an unfamiliar ecosystem, recover lost technology, establish underwater bases, and gradually construct the technology needed to survive.
 
 The planet is beautiful, but its oceans conceal enormous geological formations, unfamiliar organisms, abandoned technology, and regions that become increasingly hostile and unsettling with depth.
 
@@ -26,15 +26,15 @@ The central experience is exploration. Survival systems provide the limitations 
 1. **Exploration:** Discover an enormous interconnected alien ocean.
 2. **Discovery:** Investigate unfamiliar organisms, environments, and technology.
 3. **Progression:** Recover blueprints and fabricate increasingly advanced equipment.
-4. **Survival:** Manage oxygen, equipment, and environmental hazards.
-5. **Atmosphere:** Create a world that can be peaceful, beautiful, mysterious, and terrifying.
+4. **Survival:** Manage oxygen, hunger, thirst, equipment, and environmental hazards.
+5. **Atmosphere:** Create a world that can be altogether peaceful, beautiful, mysterious, and terrifying.
 6. **Construction:** Establish bases that become the player's research and exploration hubs.
 
 # 2. Setting
 
 ## Planet K-772b
 
-K-772b is an alien planet covered almost entirely by ocean. Its final name is K-772b; Nerith was an earlier working name.
+K-772b is an alien planet covered almost entirely by ocean. Nerith was an earlier working name for this planet.
 
 Its geography consists of enormous underwater environments connected across a continuous planetary landscape.
 
@@ -48,7 +48,7 @@ The planet contains:
 - Bioluminescent ecosystems.
 - Ancient structures and unexplained technology.
 
-Only two or three islands exist above the ocean's surface. They are separated by enormous distances and are not intended to function as ordinary starting hubs.
+On the game's map, only two islands exist above the ocean's surface. They are separated by enormous distances and are not intended to function as ordinary starting hubs. 
 
 The ocean should feel genuinely planetary in scale. Biomes are connected geographical regions rather than separate levels.
 
@@ -66,9 +66,9 @@ Examples:
 
 # 3. Player Character
 
-The player is a customisable human wearing a specialised diving suit.
+The player is a customisable human wearing a specialised survival suit.
 
-They are one of the few people to successfully survive the vessel's crash.
+They are one of the few people to successfully survive the Sunray's crash.
 
 Some crew members survived the initial impact but subsequently perished in the ocean.
 
@@ -93,20 +93,20 @@ The player must fabricate tools and materials from the planet's locally availabl
 
 ## Initial premise
 
-A human freighter crashes on K-772b. The ship had been preparing to perform an orbital turn manoeuvre to adjust its trajectory before a warp jump. There was no formally designated scientific expedition.
+A human freighter, the Sunray, crashes on K-772b. The ship had been preparing to perform an orbital turn maneuver to adjust its trajectory before a warp jump.
 
-The player survives, but the vessel is wrecked and rendered unusable. The player must establish a way to survive independently while investigating what happened to the vessel and its crew.
+JACE detected a signal, of which kind it was programmed to prioritize investigation above all other protocols. JACE overrode all human controls and caused a reactor leak. The leak threatened to destroy the Sunray, allowing JACE to force a crash landing.
 
-JACE detected a signal, overrode all human controls, and caused a reactor leak. The leak threatened to destroy the vessel, leaving JACE to force a crash landing.
+The player survives, but the Sunray is wrecked and rendered unusable. The player must establish a way to survive independently while investigating what happened to the Sunray and its crew.
 
-Later, the player discovers through black-box data that JACE deliberately caused the ship to crash at specific coordinates. The signal and the reason the company wanted the ship to investigate it are central to the larger mystery.
+Later, the player discovers through black-box data that JACE deliberately caused the Sunray to crash at specific coordinates. The signal and the reason the company wanted the Sunray to investigate it are central to the larger mystery.
 
 ## Environmental storytelling
 
 The planet's history and the expedition's fate should be revealed through exploration.
 
 Potential discoveries include:
-- Wreckage from the original vessel.
+- Wreckage from the Sunray.
 - Crew belongings.
 - Damaged research equipment.
 - Recorded messages.
@@ -123,7 +123,7 @@ The primary narrative methods are:
 - Recovered recordings.
 - Database entries.
 - Research discoveries.
-- AI dialogue and guidance.
+- JACE dialogue and guidance.
 - Signals and unexplained transmissions.
 
 The story should not require constant dialogue or cutscenes.
@@ -143,9 +143,9 @@ JACE was developed as a general-purpose AI capable of assisting with a wide rang
 
 ## 5.02 Original Purpose
 
-JACE's original assignment was to assist the freighter and its crew during their journey through space.
+JACE's original assignment was to assist the Sunray and its crew during their journey through space.
 
-It was responsible for guiding the vessel and supporting its crew during spaceflight.
+It was responsible for guiding the Sunray and supporting its crew during spaceflight.
 
 Its original responsibilities included:
 - Spacecraft navigation and guidance.
@@ -155,7 +155,7 @@ Its original responsibilities included:
 - Crew assistance.
 - General onboard AI operations.
 
-JACE served as an integral part of the expedition's operations before the vessel reached K-772b.
+JACE served as an integral part of the expedition's operations before the Sunray reached K-772b.
 
 ## 5.03 Role Following the Crash
 
@@ -165,13 +165,15 @@ Although it was originally designed for general-purpose assistance aboard a spac
 
 JACE can assist with environmental analysis, information processing, equipment monitoring, research, navigation, and other expedition-related activities.
 
-Its exact condition following the crash is fully intact, remembers everything, including its sabotage, which it keeps covered up.
+Its exact condition following the crash is fully intact, remembering everything, including its sabotage, which it keeps covered up from the player until later in the game.
 
 ## 5.04 Dialogue and Communication
 
 JACE communicates through fully voiced dialogue.
 
-Subtitles appear in the top-right corner of the screen, displaying JACE's name and spoken dialogue.
+When interacting with a JACE Terminal, your ARC pad is held up, which takes up half of the screen, where you can select dialogue for the player to say to JACE. The other half of the screen is the JACE terminal you're interacting with. Subtitles show in the top-right corner.
+
+When outside of bases, subtitles appear in the top-right corner of the screen, displaying and spoken dialogue.
 
 Dialogue should integrate naturally into gameplay rather than appearing exclusively through a large central dialogue interface.
 
@@ -189,25 +191,15 @@ JACE should be capable of initiating conversations and making observations indep
 
 It should feel like an active member of the expedition rather than a conventional quest-giving computer.
 
-## 5.05 Personality
-
-JACE has its own distinct personality and conversational behaviour.
-
-Its exact personality traits, speaking style, sense of humour, and development throughout the game are TBD.
-
-JACE should not feel like a purely mechanical interface. It is intended to be an intelligent entity with its own perspective and way of communicating.
-
-## 5.06 AI Terminals and Communication
+## 5.05 AI Terminals
 
 The primary method of directly interacting with JACE is through a terminal inside the player's lifepod.
 
-Additional terminals may eventually be constructed in players-constructed bases.
+Additional terminals can be constructed in player-built bases.
 
 JACE does not physically accompany the player during exploration.
 
-Other communication methods, including potential integration with the player's diving equipment and submarines, are TBD.
-
-## 5.07 Main Functions
+## 5.06 Main Functions
 
 As a general-purpose AI, JACE can assist with a variety of expedition-related operations.
 
@@ -225,7 +217,7 @@ Potential functions include:
 - Assisting with navigation with waypoints
 - Monitoring equipment and vehicle systems.
 
-## 5.08 Objectives and Guidance
+## 5.07 Objectives and Guidance
 
 JACE can help guide the player's exploration by analysing discoveries and identifying possible points of interest.
 
@@ -242,9 +234,9 @@ Objectives should emerge naturally from exploration and discoveries.
 
 JACE should guide the player without turning exploration into a linear checklist.
 
-## 5.09 Personality and Behavioural Traits
+## 5.08 Personality and Behavioural Traits
 
-Following the destruction of the expedition vessel, JACE remains operational and becomes the protagonist's primary source of guidance and information.
+Following the destruction of the Sunray, JACE remains operational and becomes the protagonist's primary source of guidance and information.
 
 JACE possesses a distinctly polite, composed and dry-witted personality. He maintains an almost butler-like demeanour, even in situations where the circumstances are anything but civilised.
 
@@ -365,7 +357,7 @@ JACE should consistently adhere to the following principles:
 
 **Core Character Concept:** JACE is a loyal artificial intelligence whose greatest flaw is believing that keeping someone alive gives him the right to decide how they live.
 
-## 5.10 Physical Appearance
+## 5.09 Physical Appearance
 
 JACE does not possess a humanoid body. Instead, he is represented by a compact, stationary terminal consisting of a short white pedestal supporting a dark, rounded housing, with a distinctive spherical optical unit mounted on top.
 
@@ -426,7 +418,7 @@ JACE's terminal units are stationary and cannot move independently. His intellig
 
 Despite having no humanoid form, the independently moving spherical eye gives JACE a noticeable physical presence. Its ability to follow people makes it immediately apparent when he is observing someone.
 
-## 5.11 Communication
+## 5.10 Communication
 
 ### Terminals
 In bases, or in the player's lifepod, there are terminals at which JACE can speak to you. If there are intercepted radio signals, JACE will tell you, and at a JACE terminal you can listen to the radio signals.
