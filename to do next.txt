@@ -12,22 +12,17 @@ Code the actual game.
 NEXT TIME:
 
 Work with Rowan on the TBD questions.
-Started: 
+Resolved Questions:
 
-## Resolved Questions
-
-**1. The Ancient Warning Signal**
-
+1. The Ancient Warning Signal
 The rhythmic warning signal originates from the ancient alien civilisation's Prime Containment Complex beneath K-772b's oceans. It is an automated warning intended to discourage approaching vessels, informing them that a dangerous biological threat is contained on the planet and should remain contained. The signal has always been active. It was not triggered by the Sunray's arrival or a recent containment breach.
 
-**2. The Corporation's Knowledge and Intentions**
-
+2. The Corporation's Knowledge and Intentions
 The corporation knows only that the facility may contain a valuable biological asset. They believe it could potentially be developed into a biological weapon or used to modify and enhance human biology. They do not know exactly what the organism is, how it works, or what its full capabilities are. Their intention is to retrieve the asset for further investigation and potential development.
 
-## Next Question to Discuss
+Next Question to Discuss:
 
-**3. The History and Central Mystery of K-772b**
-
+3. The History and Central Mystery of K-772b
 Explore the broader mysteries of the planet, including:
 - The ancient alien civilisation and its history on K-772b.
 - The discovery and nature of the neural parasites.
@@ -35,8 +30,7 @@ Explore the broader mysteries of the planet, including:
 - The Siphoner Leviathans and their relationship with the parasites.
 - What ultimately happened to the ancient civilisation.
 
-**Important:** The central mystery is not limited to one of these subjects. It encompasses the planet's ancient history, its inhabitants, the parasites, and the containment facility.
+Important: The central mystery is not limited to one of these subjects. It encompasses the planet's ancient history, its inhabitants, the parasites, and the containment facility.
 
-## Development Instructions
-
-Continue working through the unresolved design questions in GDD Section 23, in order. Ask one focused question at a time, incorporate the user's answers accurately, and do not invent or establish canon without their approval.
+Development Instructions:
+Continue working through the unresolved design questions in GDD Section 23, in order. Work on one focused question at a time, incorporate the answers accurately, and do not invent or establish canon without specific approval.
