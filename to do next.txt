@@ -1,5 +1,8 @@
 Come up with base modules.
 
+Brainstorm the ARC pads:
+ARC – Analysis & Reconnaissance Computer. Fits a device built for surveying new areas, cataloging flora/fauna, and managing beacons.
+
 Work on the biomes
 
 Work on fish concept arts.
