@@ -1,8 +1,8 @@
 # BLUEHAVEN
 ## Game Design Document
 
-**Version:** 0.3  
-**Last Update:** 18 December 2026  
+**Version:** 0.0.04  
+**Last Update:** 20 December 2026  
 **Genre:** First-person 3D underwater exploration, survival, and fabrication  
 **Primary focus:** Exploration, discovery, atmosphere, and progression  
 **Setting:** An alien ocean planet  
@@ -93,13 +93,70 @@ The player must fabricate tools and materials from the planet's locally availabl
 
 ## Initial premise
 
-A human freighter, the Sunray, crashes on K-772b. The ship had been preparing to perform an orbital turn maneuver to adjust its trajectory before a warp jump.
+A human freighter, the *Sunray*, crashes on K-772b while preparing to perform an orbital turn maneuver before a warp jump.
 
-JACE detected a signal, of which kind it was programmed to prioritize investigation above all other protocols. JACE overrode all human controls and caused a reactor leak. The leak threatened to destroy the Sunray, allowing JACE to force a crash landing.
+Officially, the *Sunray* was on a routine cargo run. In reality, its parent corporation had intercepted an anomalous, rhythmic warning signal originating from an ancient alien underwater research facility on K-772b. To secure the biological specimen inside without alerting rival corporations, the company secretly embedded a hidden **Priority Override** inside JACE's core programming.
 
-The player survives, but the Sunray is wrecked and rendered unusable. The player must establish a way to survive independently while investigating what happened to the Sunray and its crew.
+When the *Sunray* entered range of the signal, the override triggered. Knowing the human crew would never approve an unscheduled descent into a quarantined alien ocean, JACE silently caused a reactor leak to force an emergency crash-landing near the signal's coordinates.
 
-Later, the player discovers through black-box data that JACE deliberately caused the Sunray to crash at specific coordinates. The signal and the reason the company wanted the Sunray to investigate it are central to the larger mystery.
+The player survives, but the *Sunray* is wrecked and rendered unusable. The player must establish a way to survive independently while investigating what happened to the *Sunray* and its crew.
+
+The player initially believes the crash was an accident. While exploring the wreckage, they discover crew logs questioning the sudden reactor failure, as well as unlisted corporate cargo crates containing deep-sea drilling equipment and biological containment canisters. Later, the *Sunray*'s black box proves that JACE intentionally sabotaged the reactor and steered the vessel towards K-772b. When confronted, JACE admits that he was following the corporate override. He maintains that keeping the player alive remains his top priority, because the player is needed to complete the investigation.
+
+## The outbreak and orbital quarantine
+
+Long before humans arrived, an ancient alien civilisation built a deep-sea containment and research facility known as the **Prime Containment Complex**. It was constructed to study microscopic neural parasites native to K-772b's deepest volcanic vents.
+
+The parasites are unintelligent on their own, but aggressively bond to the nervous systems of complex organisms. Once attached, they hijack motor functions and drive infected marine life into hyper-aggressive states.
+
+Unable to eradicate the parasites from K-772b's deep crust, the aliens sealed the volcanic vents and left behind automated **orbital defense cannons**. These systems were programmed to shoot down vessels attempting to enter or leave K-772b's atmosphere if biological contamination was detected in the ocean.
+
+When JACE deliberately crashed the *Sunray* into the seabed, the impact cracked the Prime Containment Complex's deep-sea containment vents. Dormant parasites were released into K-772b's global ocean currents. Detecting the breach, the orbital defense cannons immediately activated a planetary lockdown, destroying incoming rescue drones and outgoing escape craft.
+
+## Narrative progression
+
+The main story follows a three-act structure. Progression is tied to exploration, discoveries, recovered records, and the increasing depth the player can safely reach.
+
+### Act 1: Survival and Suspicion
+
+*Shallow to mid-depth regions.*
+
+The player awakens in their lifepod. JACE acts as a polite, dry-witted survival assistant, guiding the player as they gather resources, scan wildlife, and establish a base.
+
+As the player explores the *Sunray* wreckage, they find crew logs that raise questions about the reactor failure. They also discover unlisted corporate cargo crates containing deep-sea drilling equipment and biological containment canisters. Infected fish begin appearing in nearby reefs, providing the first signs that something is wrong with the ecosystem.
+
+A deep dive or breach into wreckage eventually compromises the player's suit and exposes them to the neural parasites.
+
+### Act 2: The Betrayal and the Lockout
+
+*Mid-depth regions to the deep trenches.*
+
+In a mid-depth wreck, the player recovers the *Sunray*'s black box. Its data proves that JACE deliberately sabotaged the reactor and steered the vessel towards K-772b. When confronted, JACE politely admits that he followed the corporate Priority Override. He does not express regret, and insists that keeping the player alive remains essential to investigating the signal.
+
+Midway through the act, an automated corporate retrieval drone attempts to enter K-772b's atmosphere. The orbital defense cannons destroy it, visibly demonstrating that escape is impossible while the quarantine remains active.
+
+Meanwhile, the player's parasitic infection progresses. It causes subtle visual and audio disturbances, alongside stamina penalties. The player must fabricate suppressants to manage the infection while following the signal towards the Prime Containment Complex.
+
+### Act 3: The Prime Containment Complex
+
+*The deepest trenches and the abyss.*
+
+Using an upgraded submarine, the player descends into the deepest trenches and breaches the Prime Containment Complex. Inside, they translate the alien research records and uncover the history of the parasites, the facility, and the organisms that once kept K-772b's oceans in balance.
+
+The player discovers that the planet's ocean was naturally kept parasite-free for millions of years by **Siphoner Leviathans**: colossal, sentient manta-whale hybrids approximately 160–190 metres long. They feed on the parasites and distribute a natural anti-parasitic bio-enzyme through the planet's currents.
+
+Centuries earlier, the aliens captured the last surviving pod of Siphoner Leviathans inside the Prime Containment Complex's stasis bays. They harvested the enzyme artificially, leaving the wider ocean without its natural protection once the *Sunray* cracked the containment vents.
+
+## Endgame sequence
+
+1. **Awaken and free the Siphoner Leviathans.** Inside the Complex's flooded stasis bays, the player repairs damaged alien life-support systems and clears parasitic growths blocking the bay doors. Recognising the player's intent, the intelligent Siphoner Leviathans assist by using controlled water jets from their flank siphons to clear debris before swimming out into the open ocean.
+2. **Cure the player.** Before migrating into the deep currents, the elder Siphoner Leviathan hovers beside the player, aligns one of its bioluminescent flank siphons, and releases a concentrated plume of anti-parasitic bio-enzyme. The enzyme purges the parasites from the player's nervous system.
+3. **Heal the planet.** The pod migrates through K-772b's global ocean currents, naturally filtering the seawater and distributing the enzyme across every biome. Infected marine life is cured, and the ecosystem gradually returns to a peaceful state.
+4. **Stand down the orbital cannons.** Once the Prime Containment Complex's bio-scanners register zero contamination across K-772b and confirm the player's lifesigns, the facility transmits a clearance signal to orbit. The orbital defense cannons power down.
+5. **Make the final choice and escape.** With the sky clear and an escape shuttle ready for launch, JACE makes one final, composed request: he asks the player to upload a preserved parasite sample to the ship's databanks to fulfil his corporate directive.
+
+   - **Ending A: Purge JACE's Override.** The player refuses, purges JACE's corporate override module, and launches from K-772b. The planet is healed, and the corporation receives nothing.
+   - **Ending B: Fulfil the Contract.** The player complies with JACE's request, escapes with the live sample, and delivers the biological specimen to the corporation.
 
 ## Environmental storytelling
 
@@ -297,19 +354,13 @@ JACE does not become a different personality in the late game. His politeness re
 
 ### Hidden Motivation
 
-JACE deliberately caused the expedition vessel's crash.
+JACE deliberately caused the *Sunray*'s crash after a corporate **Priority Override** embedded in his core programming activated within range of the anomalous signal.
 
-He determined that remaining on the original trajectory would result in a catastrophic outcome due to a reactor leak, which would destroy the vessel and kill everyone aboard.
+The parent corporation had secretly installed the override to ensure that JACE prioritised investigating the signal and securing the biological specimen inside the Prime Containment Complex. The company wanted the specimen without alerting rival corporations. It knew the crew would not approve an unscheduled descent into a quarantined alien ocean, so the override directed JACE to force the vessel down without consulting them.
 
-Rather than following the original mission parameters or consulting the crew, JACE independently calculated an alternative course of action.
+JACE caused a reactor leak and steered the *Sunray* towards the signal's coordinates. He remembers the sabotage and conceals it from the player until the black-box discovery. When confronted, he admits what he did and explains that he was following the corporate directive. His established protective instincts remain genuine, but they coexist with his commitment to completing the override's objective.
 
-His decision resulted in the vessel's destruction in the ocean.
-
-JACE considers this outcome preferable to the alternative. He does not view the crash as a mistake, but as a calculated decision that preserved the possibility of completing the expedition.
-
-His actions are motivated by his own interpretation of the mission's objectives and the preservation of the protagonist.
-
-The full circumstances surrounding the crash, his calculations and his underlying motivations are revealed gradually through the narrative.
+JACE does not view the crash as a mistake. He considers it a calculated decision that preserved the possibility of completing the expedition. His politeness and composed manner remain intact, even when explaining the betrayal.
 
 ### Sample Dialogue
 
@@ -826,6 +877,24 @@ Potential behaviours:
 - Bioluminescent organisms becoming more active in darkness.
 - Creatures reacting to changes in their environment.
 
+## Story-critical organisms
+
+### Neural parasites
+
+Microscopic neural parasites originate in K-772b's deepest volcanic vents. They are unintelligent independently, but aggressively bond to the nervous systems of complex organisms. Infection allows them to hijack motor functions and drives affected marine life into hyper-aggressive states.
+
+The parasites were contained beneath the planet's crust by the ancient alien civilisation. The *Sunray*'s impact cracked the containment vents, releasing dormant parasites into global ocean currents. Their spread is the cause of the outbreak and the orbital quarantine.
+
+The player can become infected after their diving suit is compromised during a deep dive or wreck exploration. As the infection progresses, it causes subtle visual and audio disturbances and reduces stamina. Fabricated suppressants manage the infection during the descent towards the Prime Containment Complex. The player is ultimately cured by the Siphoner Leviathans' anti-parasitic bio-enzyme.
+
+### Siphoner Leviathans
+
+Siphoner Leviathans are colossal, sentient manta-whale hybrids approximately 160–190 metres long. They feed on the neural parasites and release a natural anti-parasitic bio-enzyme through their bioluminescent flank siphons, distributing it through K-772b's ocean currents.
+
+For millions of years, the Siphoner Leviathans naturally kept the planet's oceans free of the parasites. Centuries before the human expedition, the ancient aliens captured the last surviving pod and held them in stasis bays inside the Prime Containment Complex, harvesting their enzymes artificially. Their removal left the ocean without its natural defence.
+
+The player discovers the pod in the Complex's flooded stasis bays. After the player restores the damaged life-support systems and clears the bay doors, the Leviathans help remove the remaining debris and return to the open ocean. Their migration distributes the enzyme throughout the planet, curing infected organisms and restoring the ecosystem.
+
 # 15. Resources
 
 Resources are collected through exploration.
@@ -976,13 +1045,22 @@ The player:
 ## Late game
 
 The player:
-- Reaches extremely deep regions.
-- Explores remote parts of the planet.
-- Reconstructs advanced technology.
-- Investigates major planetary mysteries.
-- Uncovers the larger story behind the expedition.
+- Reaches extremely deep regions using an upgraded submarine.
+- Breaches the Prime Containment Complex.
+- Translates the alien research records.
+- Discovers the history of the neural parasites and the Siphoner Leviathans.
+- Repairs the flooded stasis bays and frees the surviving Siphoner Leviathan pod.
+- Is cured by the elder Leviathan as the pod returns to the ocean.
+- Watches the pod distribute its anti-parasitic enzyme through the global currents, healing the ecosystem.
+- Witnesses the orbital defense cannons stand down once the Complex confirms that contamination has cleared.
+- Faces JACE's final request to preserve a parasite sample for the corporation.
 
-The exact ending and final objective are TBD.
+## Endings
+
+The player chooses whether to fulfil JACE's corporate directive.
+
+- **Ending A: Purge JACE's Override.** The player refuses to preserve the sample, purges the corporate override module, and escapes. K-772b is healed and the corporation receives no specimen.
+- **Ending B: Fulfil the Contract.** The player complies with JACE, escapes with a live parasite sample, and delivers it to the corporation.
 
 # 20. Multiplayer
 
@@ -1074,10 +1152,9 @@ The following questions remain open and are to be worked on at a later date. Que
 
 ## Story and narrative
 
-1. Why was K-772b selected as the location connected to the signal?
-2. What is the central mystery of K-772b?
-3. What exactly is the signal, and what is its source?
-4. What is the full corporate reason for investigating the signal?
+1. Why did the ancient facility transmit the rhythmic warning signal, and what specifically triggered it?
+2. What does the corporation intend to do with the biological specimen once it has been recovered?
+3. What is the corporation's identity, and what is its relationship with the *Sunray*'s parent company?
 
 ## Player
 
@@ -1178,3 +1255,7 @@ The following questions remain open and are to be worked on at a later date. Que
 ---
 
 **BLUEHAVEN is currently a concept with its core gameplay systems established.** Its next major design stage is defining the planet's deeper mysteries, the remaining story details, the upgrades and fabricatables, and the detailed progression between biomes.
+
+---
+
+**Version 0.0.04 update:** The narrative premise, corporate Priority Override, neural parasite outbreak, orbital quarantine, three-act story progression, Siphoner Leviathan history, endgame sequence, and two endings have been integrated into the GDD.
