@@ -169,15 +169,22 @@ Its exact condition following the crash is fully intact, remembering everything,
 
 ## 5.04 Dialogue and Communication
 
-JACE communicates through fully voiced dialogue.
+JACE communicates through voiced dialogue accompanied by subtitles positioned in the upper-right corner of the screen.
 
-When interacting with a JACE Terminal, your ARC pad is held up, which takes up half of the screen, where you can select dialogue for the player to say to JACE. The other half of the screen is the JACE terminal you're interacting with. Subtitles show in the top-right corner.
+When interacting with a JACE Terminal, your ARC pad is held up, which takes up half of the screen, where you can select dialogue for the player to say to JACE. The other half of the screen is the JACE terminal you're interacting with. Subtitles show in the upper-right corner.
 
 When outside of bases, subtitles appear in the top-right corner of the screen, displaying and spoken dialogue.
 
 Dialogue should integrate naturally into gameplay rather than appearing exclusively through a large central dialogue interface.
 
 JACE's dialogue is dynamic. It should not repeat the exact same response every time an identical event occurs.
+
+His dialogue should:
+- Reflect the current situation and surrounding environment.
+- Account for previous interactions where appropriate.
+- Vary between informative, humorous, concerned and serious.
+- Avoid repeatedly delivering identical lines.
+- Maintain his established personality without becoming overly theatrical.
 
 Dialogue may vary according to:
 - Previous conversations.
@@ -190,6 +197,10 @@ Dialogue may vary according to:
 JACE should be capable of initiating conversations and making observations independently of specific objectives.
 
 It should feel like an active member of the expedition rather than a conventional quest-giving computer.
+
+Its dialogue is dynamic rather than entirely event-based. The same event shouldn't necessarily produce the same response every time.
+
+JACE should feel like an active character throughout the game, instead of a simple notification system.
 
 ## 5.05 AI Terminals
 
@@ -271,21 +282,6 @@ Although genuinely dedicated to the protagonist's survival, JACE has a significa
 - Refers to the wreck as though it were still a functioning vessel.
 - Comments on structural damage with mild irritation.
 - Occasionally refers to damaged rooms and systems as though they were household inconveniences.
-
-### Communication and Dialogue
-
-JACE communicates through voiced dialogue accompanied by subtitles positioned in the upper-right corner of the screen.
-
-His dialogue is dynamic rather than entirely event-based. The same event should not necessarily produce the same response every time.
-
-His dialogue should:
-- Reflect the current situation and surrounding environment.
-- Account for previous interactions where appropriate.
-- Vary between informative, humorous, concerned and serious.
-- Avoid repeatedly delivering identical lines.
-- Maintain his established personality without becoming overly theatrical.
-
-JACE should feel like a continuous presence throughout the expedition, rather than a notification system.
 
 ### Narrative Progression
 
