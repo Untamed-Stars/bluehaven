@@ -1,1 +1,9 @@
-COMBINE THE COMMUNICATION SECTIONS IN SECT 5!!!!
+Come up with base modules.
+
+Work on the biomes
+
+Work on fish concept arts.
+
+Generate the 3d models for the feesh
+
+Code the actual game.
