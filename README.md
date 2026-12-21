@@ -1,8 +1,8 @@
 # BLUEHAVEN
 ## Game Design Document
 
-**Version:** 0.0.04  
-**Last Update:** 20 December 2026  
+**Version:** 0.0.06  
+**Last Update:** 21 December 2026  
 **Genre:** First-person 3D underwater exploration, survival, and fabrication  
 **Primary focus:** Exploration, discovery, atmosphere, and progression  
 **Setting:** An alien ocean planet  
@@ -11,7 +11,7 @@
 
 ---
 
-# 1. Game Overview
+#  2. Game Overview
 
 BLUEHAVEN is a first-person underwater exploration and survival game set on an almost entirely ocean-covered alien planet.
 
@@ -30,7 +30,7 @@ The central experience is exploration. Survival systems provide the limitations 
 5. **Atmosphere:** Create a world that can be altogether peaceful, beautiful, mysterious, and terrifying.
 6. **Construction:** Establish bases that become the player's research and exploration hubs.
 
-# 2. Setting
+#  3. Setting
 
 ## Planet K-772b
 
@@ -64,7 +64,7 @@ Examples:
 - Deep regions become darker and more atmospheric.
 - Bioluminescent organisms provide local illumination.
 
-# 3. Player Character
+#  4. Player Character
 
 The player is a customisable human wearing a specialised survival suit.
 
@@ -89,7 +89,7 @@ The player does not begin with a submarine or advanced technology.
 
 The player must fabricate tools and materials from the planet's locally available resources.
 
-# 4. Story and Narrative
+#  5. Story and Narrative
 
 ## Initial premise
 
@@ -185,9 +185,95 @@ The primary narrative methods are:
 
 The story should not require constant dialogue or cutscenes.
 
-# 5. JACE AI
+#  6. The Oruun (Ancient Civilisation)
 
-## 5.01 Overview
+## 6.01 Overview
+
+The **Oruun** are an ancient extraterrestrial species originating from a world other than K-772b. They travelled to K-772b in the distant past, where they established a civilisation and constructed extensive underwater facilities, including the Prime Containment Complex.
+
+JACE refers to the Oruun as **the Ancients**, using this designation when discussing their civilisation, technology and historical presence on K-772b. *Oruun* is their translated self-designation, representing the name they use for their own species.
+
+Members of the species possess a distinctive semi-humanoid body structure, combining a relatively humanoid upper body with an unusual three-legged lower body. They are noticeably larger than humans, with an average height of approximately **6 feet 10 inches (208 cm)**.
+
+## 6.02 Physical Appearance
+
+### Upper Body
+
+The Oruun possess relatively humanoid upper bodies, featuring a defined chest, shoulders, neck and head. Their proportions are broadly comparable to human anatomy, although scaled to accommodate their larger frames.
+
+They possess two arms of approximately human proportions relative to their bodies. Each hand has four digits, including an opposable thumb. Their fingers are relatively long and somewhat slender, while retaining enough thickness to appear sturdy.
+
+### Lower Body
+
+The Oruun possess three legs arranged in a tripod configuration, with two positioned towards the front and a third positioned centrally towards the rear.
+
+Each leg is broad where it connects to the body, gradually narrowing towards the ground. Their overall shape is somewhat trapezoidal, with relatively rigid structures and movement concentrated around distinct joints.
+
+Rather than conventional feet, each leg terminates in a broad, flattened contact surface that distributes the creature's weight across the ground.
+
+All three appendages are genuine, weight-bearing legs. The Oruun do not possess tails.
+
+### Head
+
+The Oruun have distinctive angular heads, featuring a relatively broad upper section that gradually tapers towards the bottom.
+
+Two prominent horns extend horizontally from either side of the head before making sharp, approximately 90-degree bends upwards. Their shape is angular rather than curved.
+
+Instead of conventional eyes, they possess a single prominent **sensory orb** positioned centrally on the front of the head. The orb is spherical, smooth and slightly protruding, resembling a large optical organ. Its exact biological capabilities have not been established.
+
+### Outer Covering
+
+The Oruun's bodies are covered in an unfamiliar biological material that serves as their equivalent of skin. Its surface is naturally rough and irregular, featuring a textured appearance that gives their bodies considerable visual definition.
+
+The material does not resemble conventional human skin, scales or manufactured armour.
+
+The colour of this outer covering varies between individuals. Different Oruun can possess distinctly different natural body colours.
+
+## 6.03 Communication
+
+The Oruun communicate through complex vocalisations rather than conventional spoken language.
+
+Their vocalisations consist of musical, tonal sounds incorporating different pitches, rhythms and combinations of notes. Rather than forming recognisable human words, they produce sequences of tones that convey meaning.
+
+Their communication is expressive and sophisticated, allowing them to convey complex thoughts, information and emotions.
+
+### Communication Translator
+
+The Oruun developed specialised translation technology capable of interpreting their vocal language and translating it into other languages.
+
+The device supports two-way communication:
+
+- **Oruun to Human:** Interprets Oruun vocalisations and produces understandable human speech.
+- **Human to Oruun:** Analyses human speech and converts it into corresponding vocalisations that the Oruun can understand.
+
+This technology allows humans and the Oruun to communicate relatively naturally without either species needing to learn the other's language.
+
+The translator's physical design and exact operating principles remain undecided.
+
+## 6.04 Visual Reference
+
+**ARCH-01** serves as the primary visual reference for the Oruun. Its overall proportions, head design, sensory orb, horns, surface texture and general appearance establish the intended aesthetic.
+
+The written anatomical description takes precedence wherever the concept artwork inaccurately depicts their anatomy, particularly the three-legged lower body.
+
+## 6.05 Outstanding Details
+
+The following details remain undecided:
+
+- Exact natural body colours and their variations.
+- Sensory orb capabilities.
+- Detailed facial anatomy.
+- Internal biological structure.
+- Exact composition of their outer covering.
+- Physical design and operating principles of the communication translator.
+- Name of their homeworld.
+- Name and structure of their spoken language.
+- Cultural, social and political organisation.
+- Their eventual fate on K-772b.
+
+#  6. JACE AI
+
+## 6.01 Overview
 
 **Name:** JACE  
 **Full designation:** Joint Analysis and Computing Entity  
@@ -198,7 +284,7 @@ JACE is the freighter's onboard artificial intelligence, created by Jace Glover 
 
 JACE was developed as a general-purpose AI capable of assisting with a wide range of operations. It was not designed for one specific scientific discipline or task.
 
-## 5.02 Original Purpose
+## 6.02 Original Purpose
 
 JACE's original assignment was to assist the Sunray and its crew during their journey through space.
 
@@ -214,7 +300,7 @@ Its original responsibilities included:
 
 JACE served as an integral part of the expedition's operations before the Sunray reached K-772b.
 
-## 5.03 Role Following the Crash
+## 6.03 Role Following the Crash
 
 Following the vessel's crash, JACE remains an important part of the player's survival and exploration.
 
@@ -224,7 +310,7 @@ JACE can assist with environmental analysis, information processing, equipment m
 
 Its exact condition following the crash is fully intact, remembering everything, including its sabotage, which it keeps covered up from the player until later in the game.
 
-## 5.04 Dialogue and Communication
+## 6.04 Dialogue and Communication
 
 JACE communicates through voiced dialogue accompanied by subtitles positioned in the upper-right corner of the screen.
 
@@ -259,7 +345,7 @@ Its dialogue is dynamic rather than entirely event-based. The same event shouldn
 
 JACE should feel like an active character throughout the game, instead of a simple notification system.
 
-## 5.05 AI Terminals
+## 6.05 AI Terminals
 
 The primary method of directly interacting with JACE is through a terminal inside the player's lifepod.
 
@@ -267,7 +353,7 @@ Additional terminals can be constructed in player-built bases.
 
 JACE does not physically accompany the player during exploration.
 
-## 5.06 Main Functions
+## 6.06 Main Functions
 
 As a general-purpose AI, JACE can assist with a variety of expedition-related operations.
 
@@ -285,7 +371,7 @@ Potential functions include:
 - Assisting with navigation with waypoints
 - Monitoring equipment and vehicle systems.
 
-## 5.07 Objectives and Guidance
+## 6.07 Objectives and Guidance
 
 JACE can help guide the player's exploration by analysing discoveries and identifying possible points of interest.
 
@@ -302,7 +388,7 @@ Objectives should emerge naturally from exploration and discoveries.
 
 JACE should guide the player without turning exploration into a linear checklist.
 
-## 5.08 Personality and Behavioural Traits
+## 6.08 Personality and Behavioural Traits
 
 Following the destruction of the Sunray, JACE remains operational and becomes the protagonist's primary source of guidance and information.
 
@@ -404,7 +490,7 @@ JACE should consistently adhere to the following principles:
 
 **Core Character Concept:** JACE is a loyal artificial intelligence whose greatest flaw is believing that keeping someone alive gives him the right to decide how they live.
 
-## 5.09 Physical Appearance
+## 6.09 Physical Appearance
 
 JACE does not possess a humanoid body. Instead, he is represented by a compact, stationary terminal consisting of a short white pedestal supporting a dark, rounded housing, with a distinctive spherical optical unit mounted on top.
 
@@ -465,7 +551,7 @@ JACE's terminal units are stationary and cannot move independently. His intellig
 
 Despite having no humanoid form, the independently moving spherical eye gives JACE a noticeable physical presence. Its ability to follow people makes it immediately apparent when he is observing someone.
 
-## 5.10 Communication
+## 6.10 Communication
 
 ### Terminals
 In bases, or in the player's lifepod, there are terminals at which JACE can speak to you. If there are intercepted radio signals, JACE will tell you, and at a JACE terminal you can listen to the radio signals.
@@ -476,7 +562,7 @@ JACE can communicate through the player's handheld device. As you swim around K-
 ### Range
 The range does not matter. Anywhere on K-772b you will be able to hear JACE.
 
-# 6. Core Gameplay Loop
+#  7. Core Gameplay Loop
 
 The main gameplay loop is:
 
@@ -495,7 +581,7 @@ The main gameplay loop is:
 
 The player should regularly encounter discoveries that encourage further exploration.
 
-# 7. Survival Systems
+#  8. Survival Systems
 
 ## Oxygen
 
@@ -543,7 +629,7 @@ The diving suit keeps the player warm or cool under ordinary conditions. Getting
 
 These systems should support exploration rather than overwhelm it.
 
-# 8. Depth and Pressure
+#  9. Depth and Pressure
 
 Depth is an important progression mechanic.
 
@@ -559,7 +645,7 @@ Submarine depth ratings can be improved through fabrication upgrades.
 
 This creates a distinction between personal diving progression and vehicle progression.
 
-# 9. Fabrication System
+#  10. Fabrication System
 
 **Crafting is called fabrication.**
 
@@ -623,7 +709,7 @@ Recipes require specific materials.
 
 The exact resource list and material economy are TBD.
 
-# 10. Equipment
+#  11. Equipment
 
 Equipment is divided into several categories.
 
@@ -658,7 +744,7 @@ Potential equipment includes:
 
 The final equipment list is TBD.
 
-# 11. Submarines
+#  12. Submarines
 
 Submarines are essential for reaching distant and deeper regions.
 
@@ -720,7 +806,7 @@ Potential upgrades include:
 
 Submarine progression should open new areas rather than simply make existing areas easier.
 
-# 12. Base Construction
+#  13. Base Construction
 
 Bases are the player's primary safe locations, research facilities, and fabrication centres.
 
@@ -759,7 +845,7 @@ Bases should support:
 
 The player should gradually transform a small survival base into a substantial underwater research facility.
 
-# 13. Biomes
+#  14. Biomes
 
 The planet contains numerous connected biomes.
 
@@ -845,7 +931,7 @@ Each biome should have:
 
 Biomes should transition naturally into one another.
 
-# 14. Creatures and Ecosystems
+#  15. Creatures and Ecosystems
 
 The planet should contain a diverse alien marine ecosystem.
 
@@ -895,7 +981,7 @@ For millions of years, the Siphoner Leviathans naturally kept the planet's ocean
 
 The player discovers the pod in the Complex's flooded stasis bays. After the player restores the damaged life-support systems and clears the bay doors, the Leviathans help remove the remaining debris and return to the open ocean. Their migration distributes the enzyme throughout the planet, curing infected organisms and restoring the ecosystem.
 
-# 15. Resources
+#  16. Resources
 
 Resources are collected through exploration.
 
@@ -915,7 +1001,7 @@ Blood Oil is an established example of a resource that can unlock a new fabricat
 
 The complete resource catalogue is TBD.
 
-# 16. Visual Direction
+#  17. Visual Direction
 
 BLUEHAVEN aims for exceptionally high visual fidelity.
 
@@ -964,7 +1050,7 @@ The game should alternate between:
 
 The deep ocean should feel enormous, dark, and unfamiliar.
 
-# 17. Audio Direction
+#  18. Audio Direction
 
 The soundtrack uses atmospheric, underwater-tinted ambient electronica. It balances serene, wonder-filled exploration with tense, eerie moments and occasional high-energy electronic bursts. Some biomes have music tracks unique to them.
 
@@ -985,7 +1071,7 @@ Sound should help communicate distance, depth, and nearby activity.
 
 Silence should also be used deliberately.
 
-# 18. World Design and Exploration
+#  19. World Design and Exploration
 
 The world should be one continuous environment rather than a collection of disconnected levels.
 
@@ -1014,7 +1100,7 @@ Exploration should reward players with:
 
 The player should frequently find something unexpected.
 
-# 19. Game Structure
+#  20. Game Structure
 
 ## Opening
 
@@ -1062,7 +1148,7 @@ The player chooses whether to fulfil JACE's corporate directive.
 - **Ending A: Purge JACE's Override.** The player refuses to preserve the sample, purges the corporate override module, and escapes. K-772b is healed and the corporation receives no specimen.
 - **Ending B: Fulfil the Contract.** The player complies with JACE, escapes with a live parasite sample, and delivers it to the corporation.
 
-# 20. Multiplayer
+#  21. Multiplayer
 
 BLUEHAVEN will support multiplayer for up to four players.
 
@@ -1070,7 +1156,7 @@ Players can share bases and fabrication systems. Communication will use proximit
 
 Cooperative progression and JACE's support for multiple players remain to be defined.
 
-# 21. Technical and Performance Goals
+#  22. Technical and Performance Goals
 
 The visual ambition is high, so performance must be considered from the beginning.
 
@@ -1086,7 +1172,190 @@ Potential technical priorities:
 
 The world should look impressive at high settings while remaining scalable to less powerful hardware.
 
-# 22. Current Design Decisions
+#  23. Technical Development
+
+This section establishes the technical direction for world streaming, rendering, creature simulation, graphics scalability, saving, and accessibility. These systems should be considered throughout development rather than added as late-stage features.
+
+## 23.01 Large-World Streaming
+
+**Status: DECIDED**  
+**Approach: Seamless chunk-based world streaming**
+
+K-772b will use a chunk-based streaming system to manage its large, continuous underwater environment. The world is divided into smaller sections, or chunks, which can be loaded and unloaded independently as the player travels.
+
+- **Dynamic loading:** Chunks are loaded as the player approaches and unloaded when sufficiently distant.
+- **Seamless open world:** The playable ocean is one continuous, interconnected environment. Streaming boundaries must not feel like level transitions.
+- **No loading screens:** Ordinary exploration must not require loading screens between world chunks or regions.
+- **No white flashes:** Streaming must not produce white screens, flashes, abrupt fades, or other noticeable visual interruptions.
+- **Persistent world state:** Relevant changes, discoveries, collected resources, and other important world information must remain consistent when a chunk unloads and later reloads.
+- **Vertical streaming:** Streaming accounts for depth and vertical distance as well as horizontal position.
+- **Submarine compatibility:** The system must support faster travel speeds when the player is travelling in a submarine, loading the world ahead of the vehicle as needed.
+- **Loading priority:** Nearby and immediately relevant areas receive priority, while distant areas can use simplified representations or remain unloaded.
+
+**Core principle:** K-772b must feel like one continuous ocean, not a collection of stitched-together levels.
+
+## 23.02 Water and Underwater Lighting
+
+**Status: DECIDED**  
+**Visual direction: Photorealistic**
+
+Water and underwater lighting will aim for a photorealistic appearance. Rendering should create a convincing underwater environment rather than simply tinting the scene blue.
+
+Planned rendering features include:
+- Realistic water appearance, transparency, reflections, refraction, and surface distortion.
+- Depth-dependent light attenuation and natural underwater colour changes.
+- Volumetric light shafts where appropriate.
+- Underwater fog and distance-based visibility that respond to depth and environmental conditions.
+- Dynamic caustics projected onto terrain, creatures, vegetation, and other surfaces where appropriate.
+- Suspended particles such as sediment, organic matter, bubbles, and floating debris.
+- Distinct lighting and visibility characteristics across different biomes and depths.
+- Bioluminescent organisms and objects that provide convincing local illumination.
+
+The final implementation should balance visual fidelity with performance. Expensive effects should scale gracefully across graphics presets rather than making the lower presets visually unattractive.
+
+## 23.03 Creature Simulation
+
+**Status: DECIDED**  
+**Approach: Biome-based spawning and respawning, inspired by Subnautica**
+
+BLUEHAVEN will use a biome-based population management system rather than continuously simulating every organism across the entire planet. Creature populations should remain present and consistent without requiring every individual to have a permanently simulated life.
+
+- **Biome populations:** Each biome has designated creature species and suitable population ranges or limits.
+- **Dynamic spawning:** Ordinary fauna can spawn in appropriate locations within their habitats.
+- **Respawning:** Ordinary fauna gradually replenishes over time to maintain healthy populations.
+- **Distance-based simulation:** Creatures near the player receive full behaviour, navigation, movement, animation, and interaction simulation.
+- **Simplified distant simulation:** Mid-distance creatures use reduced behaviour and movement simulation where appropriate.
+- **Distant and unloaded creatures:** Creatures outside the active area can be despawned or have their simulation suspended to conserve resources.
+- **Persistent unique creatures:** Story-critical organisms, unique individuals, and other important creatures retain the world state necessary for their roles and future encounters.
+- **Population balancing:** The system maintains appropriate population density without requiring a fully simulated ecosystem.
+
+The goal is to keep K-772b feeling populated and alive while avoiding unnecessary simulation costs. Ordinary fauna should not permanently disappear simply because individual creatures are removed from active simulation.
+
+## 23.04 Graphics Settings
+
+**Status: DECIDED**  
+**Presets: Low, Medium, High, and Ultra**
+
+BLUEHAVEN will provide four primary graphics presets. Presets represent different levels of visual fidelity, not different levels of basic visual quality. Every preset must remain attractive and coherent; Low must not look deliberately degraded or unfinished.
+
+| Preset | Visual target |
+|---|---|
+| **Low** | Good-looking graphics with simplified rendering and effects. The game must still look appealing. |
+| **Medium** | Very good graphics, with greater detail in lighting, shadows, water, and environmental effects. |
+| **High** | Nearly photorealistic graphics, with advanced lighting, water, and environmental detail. |
+| **Ultra** | The full photorealistic visual experience, using the highest available visual fidelity. |
+
+The game should also provide individual settings so players can customise quality beyond the presets. Planned options include:
+- Display resolution and resolution scaling.
+- Texture quality.
+- Shadow quality.
+- Water quality.
+- Lighting quality.
+- View distance.
+- Anti-aliasing.
+- Ambient occlusion.
+- Volumetric effects.
+- Motion blur toggle.
+- V-Sync toggle.
+- Frame-rate limit.
+
+**Performance and accessibility goals:**
+- Each preset should scale rendering intelligently rather than simply disabling large groups of visual features.
+- Low and Medium must remain visually appealing.
+- Ultra should be achievable on reasonably accessible gaming hardware and must not be designed exclusively for extremely expensive, flagship PCs.
+- Performance optimisation must be considered throughout development.
+- The game should offer a strong visual experience across a range of hardware capabilities.
+
+## 23.05 Save System
+
+**Status: DECIDED**  
+**Approach: Free manual saving with autosaving**
+
+The game will use a hybrid manual and automatic save system. Saving is not tied to an in-world object or save station.
+
+- **Worlds:** Separate playthroughs are referred to as *worlds*. Players can create and maintain multiple worlds, each with its own independent progress and save data.
+- **Free manual saving:** Players can manually save their current world whenever they wish, without needing to reach a particular location or interact with a specific object.
+- **Autosaving:** The game periodically saves progress automatically.
+- **Save and Quit to Menu:** A dedicated option saves the current world and returns the player to the main menu.
+- **Persistent world state:** Relevant environmental changes, discoveries, collected resources, and progression are retained between sessions.
+- **Player state:** Inventory, equipment, location, upgrades, and other player information are saved.
+- **Important creature state:** Unique creatures and other story-relevant population information persist where necessary.
+- **Save protection:** The system should protect against corrupted or interrupted saves wherever possible.
+
+The save system should be reliable, unobtrusive, and straightforward. Players should be able to leave an exploration session without having to search for a designated save point.
+
+## 23.06 Accessibility
+
+**Status: DECIDED**  
+**Approach: Comprehensive accessibility support**
+
+BLUEHAVEN will include a dedicated accessibility and settings system. Accessibility is a core development consideration, not a small collection of options added at the end of production.
+
+### Subtitles
+- Adjustable subtitle text size.
+- Adjustable subtitle background and opacity.
+- Speaker identification.
+- Multiple font options.
+
+### Interface
+- Adjustable interface scaling.
+- Customisable HUD visibility.
+- Interface positioning options where appropriate.
+- Multiple font options.
+
+### Colour Accessibility
+Colour accessibility is a definite requirement. Important information must never rely exclusively on colour.
+
+Planned options include:
+- Dedicated colour-vision accessibility settings.
+- Multiple colourblind-friendly presets.
+- Customisable interface colours where appropriate.
+- Alternative shapes, icons, patterns, labels, or other visual indicators for important colour-coded information.
+
+### Audio
+Independent volume controls will be available for:
+- Master volume.
+- Music.
+- Dialogue.
+- Environmental ambience.
+- Sound effects.
+
+### Controls
+- Full keyboard and mouse remapping.
+- Controller button remapping.
+- Adjustable mouse sensitivity.
+- Customisable control configurations.
+
+Control remapping must be implemented and tested carefully so that custom bindings do not break essential gameplay actions or leave required controls inaccessible.
+
+### Movement
+- Toggle and hold options for sprinting and other repeated inputs where appropriate.
+- Double-tapping the movement joystick enables automatic swimming.
+- Additional movement control options where appropriate.
+
+### Camera
+- Adjustable field of view (FOV).
+- Adjustable camera sensitivity.
+- Adjustable camera movement.
+- Camera shake toggle.
+- Head-bob toggle, including a dedicated option to disable head bob.
+- Motion blur toggle.
+
+### Gameplay Assistance and Tutorials
+- An integrated tutorial introduces the player to the controls, survival systems, and important gameplay mechanics.
+- The tutorial is optional and can be skipped.
+- The tutorial is offered whenever a new world is created, allowing the player to choose whether to complete or skip it for that world.
+
+### Text
+- Adjustable text size.
+- Multiple font options.
+- Readability customisation.
+
+The accessibility options should be presented clearly and remain available for players to adjust as needed.
+
+---
+
+#  24. Current Design Decisions
 
 The following are established design decisions.
 
@@ -1146,7 +1415,7 @@ The following are established design decisions.
 - [x] High visual fidelity is a major goal.
 - [x] The world should feel continuous and enormous.
 
-# 23. Unresolved Design Questions
+#  25. Unresolved Design Questions
 
 The following questions remain open and are to be worked on at a later date. Questions already answered in the design process have been incorporated into their relevant sections of the GDD.
 
@@ -1238,15 +1507,6 @@ The following questions remain open and are to be worked on at a later date. Que
 52. How are creature sounds designed?
 53. How does JACE's dialogue integrate with environmental audio?
 
-## Technical development
-
-54. How will large-world streaming work?
-55. How will water and underwater lighting be rendered?
-56. How will creature simulation be optimised?
-57. What graphics settings will be available?
-58. What save system will be used?
-59. What accessibility options will be included?
-
 ## Multiplayer
 
 60. How will cooperative progression work?
@@ -1258,4 +1518,8 @@ The following questions remain open and are to be worked on at a later date. Que
 
 ---
 
-**Version 0.0.04 update:** The narrative premise, corporate Priority Override, neural parasite outbreak, orbital quarantine, three-act story progression, Siphoner Leviathan history, endgame sequence, and two endings have been integrated into the GDD.
+ **Version 0.0.05 update:** The narrative premise, corporate Priority Override, neural parasite outbreak, orbital quarantine, three-act story progression, Siphoner Leviathan history, endgame sequence, and two endings have been integrated into the GDD.
+
+**Version 0.0.05 update:** Added the Oruun civilisation, including their physical appearance, three-legged anatomy, vocal communication, and two-way translation technology. JACE refers to them as the Ancients.
+
+**Version 0.0.06 update:** Added Section 23, Technical Development, covering seamless chunk-based world streaming, photorealistic water and underwater lighting, biome-based creature spawning and respawning, scalable graphics presets, the Worlds save system, and comprehensive accessibility options. Resolved technical development questions have been removed from the unresolved design questions.
