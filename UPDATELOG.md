@@ -1,4 +1,4 @@
- **Version 0.0.05 update:**  
+**Version 0.0.05 update:**  
  The narrative premise, corporate Priority Override, neural parasite outbreak, orbital quarantine, three-act story progression, Siphoner Leviathan history, endgame sequence, and two endings have been integrated into the GDD.
 
 **Version 0.0.05 update:**  
