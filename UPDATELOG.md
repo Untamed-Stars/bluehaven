@@ -1,3 +1,11 @@
+# BLUEHAVEN UPDATE LOG
+---
+**Last update: 22/12/2026**
+**Latest update: v0.0.06**
+---
+
+## GDD UPDATES
+
 **Version 0.0.05 update:**  
  The narrative premise, corporate Priority Override, neural parasite outbreak, orbital quarantine, three-act story progression, Siphoner Leviathan history, endgame sequence, and two endings have been integrated into the GDD.
 
