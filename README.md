@@ -1,8 +1,8 @@
 # BLUEHAVEN
 ## Game Design Document
 
-**Version:** 0.0.06  
-**Last Update:** 21 December 2026  
+**Version:** 0.0.07  
+**Last Update:** 22 December 2026  
 **Genre:** First-person 3D underwater exploration, survival, and fabrication  
 **Primary focus:** Exploration, discovery, atmosphere, and progression  
 **Setting:** An alien ocean planet  
@@ -1150,11 +1150,85 @@ The player chooses whether to fulfil JACE's corporate directive.
 
 #  21. Multiplayer
 
-BLUEHAVEN will support multiplayer for up to four players.
+BLUEHAVEN supports cooperative multiplayer for up to **four players** in a shared world. Multiplayer is designed around a persistent shared world state, while each diver retains their own personal inventory, equipment, gear, and character adaptations.
 
-Players can share bases and fabrication systems. Communication will use proximity voice chat or an in-game proximity chat system.
+## 21.01 Cooperative Progression
 
-Cooperative progression and JACE's support for multiple players remain to be defined.
+- **Shared world state:** All players inhabit the same persistent world and experience its changes together.
+- **Story progression:** Story events, discoveries, and major narrative milestones are shared. Progress made by one player carries across the session for everyone.
+- **Base building:** Players contribute to shared bases, structures, and infrastructure. Buildings and modifications remain part of the shared world.
+- **Fabrication progression:** Unlocked recipes and fabrication discoveries are shared between players.
+- **Individual player progression:** Each diver maintains their own inventory, equipment, gear, and character adaptations.
+- **Shared exploration:** Players can explore independently or together, with discoveries contributing to the world's shared progression.
+
+The world belongs to the group, but each diver retains their own personal progression and equipment.
+
+## 21.02 Joining and Disconnecting
+
+- **Joining existing worlds:** Players can join an existing multiplayer world while it is already in progress.
+- **Non-host disconnection:** When a non-host player disconnects, their diver disappears from the world.
+- **Personal progress:** The disconnected player's inventory and personal progression are saved. If they rejoin, they reappear in the world with the items and progress they previously had.
+- **Vehicles:** Any vehicles remain in the shared world when a player disconnects. Vehicles are not owned by or permanently assigned to an individual player.
+- **Leaving a vehicle:** A player must exit any vehicle before leaving or disconnecting from the session.
+
+All vehicles are fully shared. Any player can use an available vehicle, regardless of who originally fabricated or last operated it.
+
+## 21.03 Host and Session Behaviour
+
+- The player who hosts the session is designated **Captain**.
+- The host is responsible for managing and deleting the world.
+- If the host leaves, the multiplayer session ends.
+- There is no host migration or automatic transfer of the session to another player.
+- If a new session is later hosted by a different player, that player becomes Captain.
+
+A persistent hosted-world system, potentially similar to Minecraft Realms, may be considered for a future update. It is not part of the current multiplayer design.
+
+## 21.04 JACE and Player Hierarchy
+
+JACE recognises each player individually and addresses them according to their place in the session's command hierarchy.
+
+| Player | Designation | JACE's form of address |
+|---|---|---|
+| P1 / Host | Captain | Captain |
+| P2 | First Officer | First Officer |
+| P3 | Lieutenant | Lieutenant |
+| P4 | Ensign | Ensign |
+
+In single-player, JACE addresses the player as **Captain**. In multiplayer, the host is Captain and the remaining players receive their designations according to player order.
+
+The hierarchy determines JACE's forms of address. It does not restrict the other players' ability to explore, fabricate, build, or contribute to shared progression.
+
+## 21.05 Sleeping and AFK Behaviour
+
+Sleeping does not advance the world's time. Instead, it provides an AFK option:
+
+- A sleeping player's health, thirst, and hunger are paused.
+- A bed occupied by a sleeping player cannot be deconstructed.
+
+## 21.06 Friendly Fire and Shared-World Interaction
+
+Friendly fire is disabled between teammates. Players cannot directly damage one another through friendly-fire attacks.
+
+However, shared world elements do not have permission locks. Players can freely interact with shared bases, infrastructure, and storage. This means players can intentionally or accidentally disrupt another player's session or put teammates at risk.
+
+Examples include:
+- Draining shared base power.
+- Deconstructing habitats.
+- Taking items from shared storage.
+- Luring hostile predators towards teammates.
+- Tampering with shared life-support or base oxygen systems.
+
+These interactions are possible because shared-world elements are not protected by individual ownership permissions.
+
+## 21.07 World Ownership and Permissions
+
+Only the host can manage or delete the world. Other players do not receive elevated administrative permissions or an operator-style role.
+
+There are no additional permission ranks beyond the JACE-facing player hierarchy described above.
+
+## 21.08 Multiplayer Communication
+
+Multiplayer communication will use proximity voice chat or an in-game proximity chat system.
 
 #  22. Technical and Performance Goals
 
@@ -1408,9 +1482,22 @@ The following are established design decisions.
 ### World and gameplay
 - [x] Bases are central to research and progression.
 - [x] AI communication primarily happens through base terminals.
-- [x] Multiplayer supports up to four players.
-- [x] Players can share bases and fabrication systems.
+- [x] Multiplayer supports up to four players in a shared world.
+- [x] Story progression, discoveries, base construction, and unlocked fabrication recipes are shared.
+- [x] Each diver retains their own inventory, equipment, gear, and character adaptations.
+- [x] Players can join existing worlds while a session is in progress.
+- [x] A disconnected non-host player's diver disappears, while their inventory and personal progression are saved for rejoining.
+- [x] Vehicles remain in the shared world when a player disconnects and are fully shared between players.
+- [x] Players must exit vehicles before leaving or disconnecting from a session.
+- [x] The host is Captain; the other player ranks are First Officer, Lieutenant, and Ensign.
+- [x] If the host leaves, the session ends; there is no host migration.
+- [x] Only the host can manage or delete the world.
+- [x] Friendly fire is disabled between teammates.
+- [x] Shared world elements have no individual permission locks.
+- [x] Sleeping pauses the sleeping player's health, thirst, and hunger without advancing world time.
+- [x] An occupied bed cannot be deconstructed.
 - [x] Multiplayer communication uses proximity voice chat or in-game proximity chat.
+- [x] A persistent hosted-world system may be considered for a future update.
 - [x] Exploration and discovery are the main focus.
 - [x] High visual fidelity is a major goal.
 - [x] The world should feel continuous and enormous.
@@ -1507,10 +1594,6 @@ The following questions remain open and are to be worked on at a later date. Que
 52. How are creature sounds designed?
 53. How does JACE's dialogue integrate with environmental audio?
 
-## Multiplayer
-
-60. How will cooperative progression work?
-61. How will JACE support multiple players?
 
 ---
 
@@ -1523,3 +1606,5 @@ The following questions remain open and are to be worked on at a later date. Que
 **Version 0.0.05 update:** Added the Oruun civilisation, including their physical appearance, three-legged anatomy, vocal communication, and two-way translation technology. JACE refers to them as the Ancients.
 
 **Version 0.0.06 update:** Added Section 23, Technical Development, covering seamless chunk-based world streaming, photorealistic water and underwater lighting, biome-based creature spawning and respawning, scalable graphics presets, the Worlds save system, and comprehensive accessibility options. Resolved technical development questions have been removed from the unresolved design questions.
+
+**Version 0.0.07 update:** Expanded Section 21, Multiplayer, to define four-player cooperative progression, shared world state and fabrication, individual diver inventories and progression, joining existing worlds, disconnect and rejoin behaviour, fully shared vehicles, host/session rules, JACE's Captain/First Officer/Lieutenant/Ensign hierarchy, sleeping and AFK behaviour, disabled friendly fire, unrestricted interaction with shared world elements, host-only world management, and the possibility of a persistent hosted-world system in a future update. Resolved multiplayer questions have been removed from the unresolved design questions.
