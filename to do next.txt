@@ -15,80 +15,11 @@ Code the actual game.
 NEXT TIME:
 
 Work with Rowan on the TBD questions.
+Fix the TBD questions list numbering.
+Write an update for GDD v0.0.8.
 
 
-TO BE ASSIMILATED:
 
-## Character Selection & Customisation
+ARC Pad: Personalisation
+The ARC Pad includes a dedicated **Personalisation** section, allowing players to modify their selected character's appearance after creating a world. All changes apply exclusively to the current world and are saved as part of that world's player data. Character identity, occupation, and background remain fixed.
 
-### Selectable Characters
-
-When creating a new world, players choose one of six predefined *Sunray* crew members. Each character has a fixed occupation, background and default appearance.
-
-All six are ordinary crew members rather than senior officers.
-
-| Choice | Character | Age | Occupation |
-|---|---|---:|---|
-| 1 | Rory Finn | 39 | Engineer |
-| 2 | Arthur "Artie" Pendelton | 35 | Janitor |
-| 3 | Luna Villarreal | 33 | Medical Officer |
-| 4 | Rocky Callahan | 42 | Security Officer |
-| 5 | Marisol "Mari" Reyes | 41 | Hull Technician |
-| 6 | Tessa Sutton | 46 | Cargo Handler |
-
-Full names are primarily used in ARC Pad personnel entries. Characters are generally referred to by their first names.
-
-### Default Character Appearances
-
-Each character has a distinct default appearance.
-
-| Character | Hairstyle | Hair Colour | Body Build |
-|---|---|---|---|
-| Rory Finn | Curtains | Brown | Broad |
-| Arthur "Artie" Pendelton | Messy Fringe | Black-brown | Average |
-| Luna Villarreal | Medium Wolf Cut | Blonde | Slim |
-| Rocky Callahan | Crew Cut | Black | Broad |
-| Marisol "Mari" Reyes | Low Ponytail | Mousy Brown | Slim |
-| Tessa Sutton | Half Up | Brown | Slim |
-
-### Appearance Customisation
-
-Players can customise their selected character's appearance when creating a world.
-
-Customisable features include:
-- Hairstyle.
-- Hair colour.
-- Skin tone.
-- Eye colour.
-- Facial features.
-- Body build.
-- Standard survival suit colour.
-
-**Body Builds**
-
-Players choose from six predefined body builds:
-
-- Average
-- Slim
-- Broad
-- Stocky
-- Muscular
-- Curved
-
-Body builds are fixed presets. Individual body proportions cannot be adjusted independently, keeping character collision dimensions manageable.
-
-**Colour Customisation**
-
-Colour customisation uses hue and saturation controls, similar to the vehicle colour customisation system in *Subnautica*.
-
-Players can use these controls to select their preferred colours for supported customisable features.
-
-Players select one character preset per world. Their customised appearance is saved to that world, leaving the other character presets unchanged.
-
-Character identity, occupation and background cannot be changed.
-
-### ARC Pad: Personalisation
-
-The ARC Pad includes a dedicated **Personalisation** section, allowing players to modify their selected character's appearance after world creation.
-
-Changes apply only to the current world. Character identity, occupation and background remain fixed.
