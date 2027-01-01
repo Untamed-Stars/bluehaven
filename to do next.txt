@@ -5,11 +5,11 @@ ARC – Analysis & Reconnaissance Computer. Fits a device built for surveying ne
 ARC Pad: Personalisation
 The ARC Pad includes a dedicated **Personalisation** section, allowing players to modify their selected character's appearance after creating a world. All changes apply exclusively to the current world and are saved as part of that world's player data. Character identity, occupation, and background remain fixed.
 
-Work on the biomes
+Work on the biomes.
 
 Work on fish concept arts.
 
-Generate the 3d models for the feesh
+Build the 3D models for the fish.
 
 Code the actual game.
 
