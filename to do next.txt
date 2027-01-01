@@ -1,7 +1,9 @@
 Come up with base modules.
 
-Brainstorm the ARC pads:
+Brainstorm the ARC pad (BLUEHAVEN'S PDA):
 ARC – Analysis & Reconnaissance Computer. Fits a device built for surveying new areas, cataloging flora/fauna, and managing beacons.
+ARC Pad: Personalisation
+The ARC Pad includes a dedicated **Personalisation** section, allowing players to modify their selected character's appearance after creating a world. All changes apply exclusively to the current world and are saved as part of that world's player data. Character identity, occupation, and background remain fixed.
 
 Work on the biomes
 
@@ -17,9 +19,3 @@ NEXT TIME:
 Work with Rowan on the TBD questions.
 Fix the TBD questions list numbering.
 Write an update for GDD v0.0.8.
-
-
-
-ARC Pad: Personalisation
-The ARC Pad includes a dedicated **Personalisation** section, allowing players to modify their selected character's appearance after creating a world. All changes apply exclusively to the current world and are saved as part of that world's player data. Character identity, occupation, and background remain fixed.
-
