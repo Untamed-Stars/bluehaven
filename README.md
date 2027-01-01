@@ -32,7 +32,7 @@ The central experience is exploration. Survival systems provide the limitations 
 
 #  3. Setting
 
-## Planet K-772b
+## 3.01 Planet K-772b
 
 K-772b is an alien planet covered almost entirely by ocean. Nerith was an earlier working name for this planet.
 
@@ -52,7 +52,7 @@ On the game's map, only two islands exist above the ocean's surface. They are se
 
 The ocean should feel genuinely planetary in scale. Biomes are connected geographical regions rather than separate levels.
 
-## Environmental design
+## 3.02 Environmental design
 
 The environment should feel natural rather than artificially arranged.
 
@@ -64,7 +64,7 @@ Examples:
 - Deep regions become darker and more atmospheric.
 - Bioluminescent organisms provide local illumination.
 
-#  4. Player Character
+#  4. Player Characters
 
 ## 4.01 Overview
 
@@ -107,6 +107,8 @@ Each character has a predefined default appearance.
 | Rocky Callahan | Male | Goatee | Crew Cut | Black | Broad | 
 | Mari Reyes | Female | None | Low Ponytail | Mousy Brown | Slim | 
 | Tessa Sutton | Female | None | Half Up | Brown | Slim |  
+
+## 4.05 Character customisation
 
 After selecting a character, players can customise their appearance when creating a new world.  
 
@@ -156,8 +158,6 @@ Body builds are fixed presets. Individual body proportions cannot be adjusted in
 - Cornrows
 - Locs
 
-Look up online reference for what each of these hairstyles look like.  
-
 ### Facial Hair 
 
 The below are the available choices for facial hair. Facial hair will only be changeable with the male player skins. This section will not even show on the character customisation menu if the selected base skin is female. 
@@ -170,7 +170,22 @@ The below are the available choices for facial hair. Facial hair will only be ch
 - Moustache
 - Beard and Moustache
 
-### Starting equipment
+Look up online reference for what each of these options looks like and model the designs off of them.
+
+## 4.06 Colour customisation
+
+Colour customisation uses hue and saturation controls, similar to the vehicle colour customisation system in *Subnautica*. Players can use these controls to select their preferred colours for the below supported customisable features:
+Eye
+Hair Facial Hair
+Survival Suit Colour 
+
+Skin Tone will have a number of skin tone preset colours to choose from, to prevent players from giving their skins bright blue skin tones, for example. 
+
+## 4.07 World-specific apperance
+
+Players select one character per world. Their customised appearance is saved independently to that world. Customisation does not affect the other character presets or their default appearances. Character name, occupation, and background cannot be changed. 
+
+## 4.08 Starting equipment
 
 The player begins with:
 - Basic all-purpose survival suit.
