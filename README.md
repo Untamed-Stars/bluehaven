@@ -1,8 +1,8 @@
 # BLUEHAVEN
 ## Game Design Document
 
-**Version:** 0.0.07  
-**Last Update:** 22 December 2026  
+**GDD Version:** 0.0.08   
+**Last Update:** 1 January 2027   
 **Genre:** First-person 3D underwater exploration, survival, and fabrication  
 **Primary focus:** Exploration, discovery, atmosphere, and progression  
 **Setting:** An alien ocean planet  
@@ -66,6 +66,8 @@ Examples:
 
 #  4. Player Character
 
+## 4.01 Overview
+
 The player is a customisable human wearing a specialised survival suit.
 
 They are one of the few people to successfully survive the Sunray's crash.
@@ -76,9 +78,97 @@ Their remains, equipment, research materials, and personal belongings may be dis
 
 The player is the only one to successfully survive K-772b.
 
-### Character customisation
+## 4.02 Character selection and customisation
 
-The player can choose between four base character skins. Each skin has its own name and background. Appearance options can be customised, including hair colour, skin colour, and hairstyle. The protagonist does not have voiced dialogue.
+The player can choose between six base character skins. Each skin has its own name and background. Appearance options can be customised, including hair colour, skin colour, and hairstyle. The protagonist does not have voiced dialogue.
+
+When creating or joining a new world, players select one of six predefined *Sunray* crew members. Each character has a fixed occupation, background, and default appearance.   
+
+All six selectable characters are ordinary crew members rather than senior officers.  
+| Choice | Character | Age | Occupation | 
+| ------ | ------------------------ | --: | ---------------- | 
+| 1 | Rory Finn | 39 | Engineer | 
+| 2 | Arthur "Artie" Pendelton | 35 | Janitor | 
+| 3 | Luna Villarreal | 33 | Medical Officer | 
+| 4 | Rocky Callahan | 42 | Security Officer | 
+| 5 | Marisol "Mari" Reyes | 41 | Hull Technician | 
+| 6 | Tessa Sutton | 46 | Cargo Handler |  
+
+Full names are primarily used in ARC Pad personnel records. Characters are referred to by their first names in the character selection menu. In JACE dialogue, their last names will be used, along with a title, for example "Captain Finn". See Section 22.04 for more information. 
+
+## 4.03 Default skin appearances   
+
+Each character has a predefined default appearance.  
+| Character | Gender | Facial Hair | Hairstyle | Hair Colour | Body Build | 
+| --------------- | ------ | ------------- | --------------- | ----------- | ---------- | 
+| Rory Finn | Male | Clean Shaven | Curtains | Brown | Broad | 
+| Artie Pendelton | Male | Light Stubble | Messy Fringe | Black-brown | Average | 
+| Luna Villarreal | Female | None | Medium Wolf Cut | Blonde | Slim | 
+| Rocky Callahan | Male | Goatee | Crew Cut | Black | Broad | 
+| Mari Reyes | Female | None | Low Ponytail | Mousy Brown | Slim | 
+| Tessa Sutton | Female | None | Half Up | Brown | Slim |  
+
+After selecting a character, players can customise their appearance when creating a new world.  
+
+Customisable features include:    
+- Hairstyle.
+- Hair colour.
+- Skin tone.
+- Eye colour.
+- Facial features.
+- Body build.
+- Standard survival suit colour
+
+### Body Builds Players can select from six predefined body builds:
+- Average
+- Slim
+- Broad
+- Stocky
+- Muscular
+- Curved
+
+Body builds are fixed presets. Individual body proportions cannot be adjusted independently, keeping character collision dimensions manageable.   
+
+### Hairstyles Players can select from the below hairstyles: 
+- Crew Cut
+- Pixie Cut
+- Textured Crop
+- Short Bob
+- Side Part
+- Short Wolf Cut
+- Messy Fringe
+- Layered Shoulder Cut
+- Curtains
+- Medium Wolf Cut
+- Swept Back
+- Wavy Bob
+- Long Layers
+- Long Straight
+- Long Waves
+- Butterfly Cut
+- Low Bun
+- High Ponytail
+- Low Ponytail
+- Messy Bun
+- Half up
+- Single Braid
+- Double Braids
+- Cornrows
+- Locs
+
+Look up online reference for what each of these hairstyles look like.  
+
+### Facial Hair 
+
+The below are the available choices for facial hair. Facial hair will only be changeable with the male player skins. This section will not even show on the character customisation menu if the selected base skin is female. 
+- Clean Shaven
+- Light Stubble
+- Heavy Stubble
+- Short Beard
+- Full Beard
+- Goatee
+- Moustache
+- Beard and Moustache
 
 ### Starting equipment
 
@@ -271,9 +361,9 @@ The following details remain undecided:
 - Cultural, social and political organisation.
 - Their eventual fate on K-772b.
 
-#  6. JACE AI
+#  7. JACE AI
 
-## 6.01 Overview
+## 7.01 Overview
 
 **Name:** JACE  
 **Full designation:** Joint Analysis and Computing Entity  
@@ -284,7 +374,7 @@ JACE is the freighter's onboard artificial intelligence, created by Jace Glover 
 
 JACE was developed as a general-purpose AI capable of assisting with a wide range of operations. It was not designed for one specific scientific discipline or task.
 
-## 6.02 Original Purpose
+## 7.02 Original Purpose
 
 JACE's original assignment was to assist the Sunray and its crew during their journey through space.
 
@@ -300,7 +390,7 @@ Its original responsibilities included:
 
 JACE served as an integral part of the expedition's operations before the Sunray reached K-772b.
 
-## 6.03 Role Following the Crash
+## 7.03 Role Following the Crash
 
 Following the vessel's crash, JACE remains an important part of the player's survival and exploration.
 
@@ -310,7 +400,7 @@ JACE can assist with environmental analysis, information processing, equipment m
 
 Its exact condition following the crash is fully intact, remembering everything, including its sabotage, which it keeps covered up from the player until later in the game.
 
-## 6.04 Dialogue and Communication
+## 7.04 Dialogue and Communication
 
 JACE communicates through voiced dialogue accompanied by subtitles positioned in the upper-right corner of the screen.
 
@@ -345,7 +435,7 @@ Its dialogue is dynamic rather than entirely event-based. The same event shouldn
 
 JACE should feel like an active character throughout the game, instead of a simple notification system.
 
-## 6.05 AI Terminals
+## 7.05 AI Terminals
 
 The primary method of directly interacting with JACE is through a terminal inside the player's lifepod.
 
@@ -353,7 +443,7 @@ Additional terminals can be constructed in player-built bases.
 
 JACE does not physically accompany the player during exploration.
 
-## 6.06 Main Functions
+## 7.06 Main Functions
 
 As a general-purpose AI, JACE can assist with a variety of expedition-related operations.
 
@@ -371,7 +461,7 @@ Potential functions include:
 - Assisting with navigation with waypoints
 - Monitoring equipment and vehicle systems.
 
-## 6.07 Objectives and Guidance
+## 7.07 Objectives and Guidance
 
 JACE can help guide the player's exploration by analysing discoveries and identifying possible points of interest.
 
@@ -388,7 +478,7 @@ Objectives should emerge naturally from exploration and discoveries.
 
 JACE should guide the player without turning exploration into a linear checklist.
 
-## 6.08 Personality and Behavioural Traits
+## 7.08 Personality and Behavioural Traits
 
 Following the destruction of the Sunray, JACE remains operational and becomes the protagonist's primary source of guidance and information.
 
@@ -400,7 +490,7 @@ Although genuinely dedicated to the protagonist's survival, JACE has a significa
 
 **Polished and Professional**
 - Consistently polite, articulate and composed.
-- Addresses the protagonist as "Captain".
+- Addresses the players as their hierarchal titles.
 - Rarely raises his voice or displays obvious distress.
 - Maintains professionalism regardless of the situation.
 
@@ -490,7 +580,7 @@ JACE should consistently adhere to the following principles:
 
 **Core Character Concept:** JACE is a loyal artificial intelligence whose greatest flaw is believing that keeping someone alive gives him the right to decide how they live.
 
-## 6.09 Physical Appearance
+## 7.09 Physical Appearance
 
 JACE does not possess a humanoid body. Instead, he is represented by a compact, stationary terminal consisting of a short white pedestal supporting a dark, rounded housing, with a distinctive spherical optical unit mounted on top.
 
@@ -551,7 +641,7 @@ JACE's terminal units are stationary and cannot move independently. His intellig
 
 Despite having no humanoid form, the independently moving spherical eye gives JACE a noticeable physical presence. Its ability to follow people makes it immediately apparent when he is observing someone.
 
-## 6.10 Communication
+## 7.10 Communication
 
 ### Terminals
 In bases, or in the player's lifepod, there are terminals at which JACE can speak to you. If there are intercepted radio signals, JACE will tell you, and at a JACE terminal you can listen to the radio signals.
@@ -562,7 +652,7 @@ JACE can communicate through the player's handheld device. As you swim around K-
 ### Range
 The range does not matter. Anywhere on K-772b you will be able to hear JACE.
 
-#  7. Core Gameplay Loop
+#  8. Core Gameplay Loop
 
 The main gameplay loop is:
 
@@ -581,7 +671,7 @@ The main gameplay loop is:
 
 The player should regularly encounter discoveries that encourage further exploration.
 
-#  8. Survival Systems
+#  9. Survival Systems
 
 ## Oxygen
 
@@ -629,7 +719,7 @@ The diving suit keeps the player warm or cool under ordinary conditions. Getting
 
 These systems should support exploration rather than overwhelm it.
 
-#  9. Depth and Pressure
+#  10. Depth and Pressure
 
 Depth is an important progression mechanic.
 
@@ -645,7 +735,7 @@ Submarine depth ratings can be improved through fabrication upgrades.
 
 This creates a distinction between personal diving progression and vehicle progression.
 
-#  10. Fabrication System
+#  11. Fabrication System
 
 **Crafting is called fabrication.**
 
@@ -709,7 +799,7 @@ Recipes require specific materials.
 
 The exact resource list and material economy are TBD.
 
-#  11. Equipment
+#  12. Equipment
 
 Equipment is divided into several categories.
 
@@ -744,7 +834,7 @@ Potential equipment includes:
 
 The final equipment list is TBD.
 
-#  12. Submarines
+#  13. Submarines
 
 Submarines are essential for reaching distant and deeper regions.
 
@@ -806,7 +896,7 @@ Potential upgrades include:
 
 Submarine progression should open new areas rather than simply make existing areas easier.
 
-#  13. Base Construction
+#  14. Base Construction
 
 Bases are the player's primary safe locations, research facilities, and fabrication centres.
 
@@ -845,7 +935,7 @@ Bases should support:
 
 The player should gradually transform a small survival base into a substantial underwater research facility.
 
-#  14. Biomes
+#  15. Biomes
 
 The planet contains numerous connected biomes.
 
@@ -931,7 +1021,7 @@ Each biome should have:
 
 Biomes should transition naturally into one another.
 
-#  15. Creatures and Ecosystems
+#  16. Creatures and Ecosystems
 
 The planet should contain a diverse alien marine ecosystem.
 
@@ -981,7 +1071,7 @@ For millions of years, the Siphoner Leviathans naturally kept the planet's ocean
 
 The player discovers the pod in the Complex's flooded stasis bays. After the player restores the damaged life-support systems and clears the bay doors, the Leviathans help remove the remaining debris and return to the open ocean. Their migration distributes the enzyme throughout the planet, curing infected organisms and restoring the ecosystem.
 
-#  16. Resources
+#  17. Resources
 
 Resources are collected through exploration.
 
@@ -1001,7 +1091,7 @@ Blood Oil is an established example of a resource that can unlock a new fabricat
 
 The complete resource catalogue is TBD.
 
-#  17. Visual Direction
+#  18. Visual Direction
 
 BLUEHAVEN aims for exceptionally high visual fidelity.
 
@@ -1050,7 +1140,7 @@ The game should alternate between:
 
 The deep ocean should feel enormous, dark, and unfamiliar.
 
-#  18. Audio Direction
+#  19. Audio Direction
 
 The soundtrack uses atmospheric, underwater-tinted ambient electronica. It balances serene, wonder-filled exploration with tense, eerie moments and occasional high-energy electronic bursts. Some biomes have music tracks unique to them.
 
@@ -1071,7 +1161,7 @@ Sound should help communicate distance, depth, and nearby activity.
 
 Silence should also be used deliberately.
 
-#  19. World Design and Exploration
+#  20. World Design and Exploration
 
 The world should be one continuous environment rather than a collection of disconnected levels.
 
@@ -1100,7 +1190,7 @@ Exploration should reward players with:
 
 The player should frequently find something unexpected.
 
-#  20. Game Structure
+#  21. Game Structure
 
 ## Opening
 
@@ -1148,11 +1238,11 @@ The player chooses whether to fulfil JACE's corporate directive.
 - **Ending A: Purge JACE's Override.** The player refuses to preserve the sample, purges the corporate override module, and escapes. K-772b is healed and the corporation receives no specimen.
 - **Ending B: Fulfil the Contract.** The player complies with JACE, escapes with a live parasite sample, and delivers it to the corporation.
 
-#  21. Multiplayer
+#  22. Multiplayer
 
 BLUEHAVEN supports cooperative multiplayer for up to **four players** in a shared world. Multiplayer is designed around a persistent shared world state, while each diver retains their own personal inventory, equipment, gear, and character adaptations.
 
-## 21.01 Cooperative Progression
+## 22.01 Cooperative Progression
 
 - **Shared world state:** All players inhabit the same persistent world and experience its changes together.
 - **Story progression:** Story events, discoveries, and major narrative milestones are shared. Progress made by one player carries across the session for everyone.
@@ -1163,7 +1253,7 @@ BLUEHAVEN supports cooperative multiplayer for up to **four players** in a share
 
 The world belongs to the group, but each diver retains their own personal progression and equipment.
 
-## 21.02 Joining and Disconnecting
+## 22.02 Joining and Disconnecting
 
 - **Joining existing worlds:** Players can join an existing multiplayer world while it is already in progress.
 - **Non-host disconnection:** When a non-host player disconnects, their diver disappears from the world.
@@ -1173,17 +1263,17 @@ The world belongs to the group, but each diver retains their own personal progre
 
 All vehicles are fully shared. Any player can use an available vehicle, regardless of who originally fabricated or last operated it.
 
-## 21.03 Host and Session Behaviour
+## 22.03 Host and Session Behaviour
 
 - The player who hosts the session is designated **Captain**.
 - The host is responsible for managing and deleting the world.
 - If the host leaves, the multiplayer session ends.
 - There is no host migration or automatic transfer of the session to another player.
-- If a new session is later hosted by a different player, that player becomes Captain.
+- If a new session, in a separate world, is later hosted by a different player, but the first world's host joins, only the host of the new world becomes Captain.
 
 A persistent hosted-world system, potentially similar to Minecraft Realms, may be considered for a future update. It is not part of the current multiplayer design.
 
-## 21.04 JACE and Player Hierarchy
+## 22.04 JACE and Player Hierarchy
 
 JACE recognises each player individually and addresses them according to their place in the session's command hierarchy.
 
@@ -1198,16 +1288,16 @@ In single-player, JACE addresses the player as **Captain**. In multiplayer, the 
 
 The hierarchy determines JACE's forms of address. It does not restrict the other players' ability to explore, fabricate, build, or contribute to shared progression.
 
-## 21.05 Sleeping and AFK Behaviour
+## 22.05 Sleeping and AFK Behaviour
 
 Sleeping does not advance the world's time. Instead, it provides an AFK option:
 
 - A sleeping player's health, thirst, and hunger are paused.
 - A bed occupied by a sleeping player cannot be deconstructed.
 
-## 21.06 Friendly Fire and Shared-World Interaction
+## 22.06 Friendly Fire and Shared-World Interaction
 
-Friendly fire is disabled between teammates. Players cannot directly damage one another through friendly-fire attacks.
+Friendly fire is disabled between players. Players cannot directly damage one another through friendly-fire attacks.
 
 However, shared world elements do not have permission locks. Players can freely interact with shared bases, infrastructure, and storage. This means players can intentionally or accidentally disrupt another player's session or put teammates at risk.
 
@@ -1220,17 +1310,17 @@ Examples include:
 
 These interactions are possible because shared-world elements are not protected by individual ownership permissions.
 
-## 21.07 World Ownership and Permissions
+## 22.07 World Ownership and Permissions
 
 Only the host can manage or delete the world. Other players do not receive elevated administrative permissions or an operator-style role.
 
 There are no additional permission ranks beyond the JACE-facing player hierarchy described above.
 
-## 21.08 Multiplayer Communication
+## 22.08 Multiplayer Communication
 
 Multiplayer communication will use proximity voice chat or an in-game proximity chat system.
 
-#  22. Technical and Performance Goals
+#  23. Technical and Performance Goals
 
 The visual ambition is high, so performance must be considered from the beginning.
 
@@ -1246,13 +1336,12 @@ Potential technical priorities:
 
 The world should look impressive at high settings while remaining scalable to less powerful hardware.
 
-#  23. Technical Development
+#  24. Technical Development
 
 This section establishes the technical direction for world streaming, rendering, creature simulation, graphics scalability, saving, and accessibility. These systems should be considered throughout development rather than added as late-stage features.
 
-## 23.01 Large-World Streaming
+## 24.01 Large-World Streaming
 
-**Status: DECIDED**  
 **Approach: Seamless chunk-based world streaming**
 
 K-772b will use a chunk-based streaming system to manage its large, continuous underwater environment. The world is divided into smaller sections, or chunks, which can be loaded and unloaded independently as the player travels.
@@ -1268,9 +1357,8 @@ K-772b will use a chunk-based streaming system to manage its large, continuous u
 
 **Core principle:** K-772b must feel like one continuous ocean, not a collection of stitched-together levels.
 
-## 23.02 Water and Underwater Lighting
+## 24.02 Water and Underwater Lighting
 
-**Status: DECIDED**  
 **Visual direction: Photorealistic**
 
 Water and underwater lighting will aim for a photorealistic appearance. Rendering should create a convincing underwater environment rather than simply tinting the scene blue.
@@ -1287,9 +1375,8 @@ Planned rendering features include:
 
 The final implementation should balance visual fidelity with performance. Expensive effects should scale gracefully across graphics presets rather than making the lower presets visually unattractive.
 
-## 23.03 Creature Simulation
+## 24.03 Creature Simulation
 
-**Status: DECIDED**  
 **Approach: Biome-based spawning and respawning, inspired by Subnautica**
 
 BLUEHAVEN will use a biome-based population management system rather than continuously simulating every organism across the entire planet. Creature populations should remain present and consistent without requiring every individual to have a permanently simulated life.
@@ -1305,9 +1392,8 @@ BLUEHAVEN will use a biome-based population management system rather than contin
 
 The goal is to keep K-772b feeling populated and alive while avoiding unnecessary simulation costs. Ordinary fauna should not permanently disappear simply because individual creatures are removed from active simulation.
 
-## 23.04 Graphics Settings
+## 24.04 Graphics Settings
 
-**Status: DECIDED**  
 **Presets: Low, Medium, High, and Ultra**
 
 BLUEHAVEN will provide four primary graphics presets. Presets represent different levels of visual fidelity, not different levels of basic visual quality. Every preset must remain attractive and coherent; Low must not look deliberately degraded or unfinished.
@@ -1340,7 +1426,7 @@ The game should also provide individual settings so players can customise qualit
 - Performance optimisation must be considered throughout development.
 - The game should offer a strong visual experience across a range of hardware capabilities.
 
-## 23.05 Save System
+## 24.05 Save System
 
 **Status: DECIDED**  
 **Approach: Free manual saving with autosaving**
@@ -1358,7 +1444,7 @@ The game will use a hybrid manual and automatic save system. Saving is not tied 
 
 The save system should be reliable, unobtrusive, and straightforward. Players should be able to leave an exploration session without having to search for a designated save point.
 
-## 23.06 Accessibility
+## 24.06 Accessibility
 
 **Status: DECIDED**  
 **Approach: Comprehensive accessibility support**
@@ -1429,7 +1515,7 @@ The accessibility options should be presented clearly and remain available for p
 
 ---
 
-#  24. Current Design Decisions
+#  25. Current Design Decisions
 
 The following are established design decisions.
 
@@ -1502,97 +1588,93 @@ The following are established design decisions.
 - [x] High visual fidelity is a major goal.
 - [x] The world should feel continuous and enormous.
 
-#  25. Unresolved Design Questions
+#  26. Unresolved Design Questions
 
-The following questions remain open and are to be worked on at a later date. Questions already answered in the design process have been incorporated into their relevant sections of the GDD.
+The following questions remain open and are to be worked on at a later date. Questions already answered in the design process have been incorporated into their relevant sections of the GDD. Questions already answered but still in this section remain to be updated and integrated into the GDD
 
 ## Story and narrative
 
-1. Why did the ancient facility transmit the rhythmic warning signal, and what specifically triggered it?
-2. What does the corporation intend to do with the biological specimen once it has been recovered?
-3. What is the corporation's identity, and what is its relationship with the *Sunray*'s parent company?
-
-## Player
-
-5. What are the names, appearances, and individual backgrounds of the four selectable protagonists?
+1. What is the corporation's identity, and what is its relationship with the *Sunray*'s parent company?
+   Westbridge Corporations. Owns the Sunray.
 
 ## Planet and geography
 
-6. What is the planet's overall geographical layout?
-7. How deep is the ocean?
-8. What are the exact locations of the two or three widely separated islands?
+2. What is the planet's overall geographical layout?
+3. How deep is the ocean?
+4. What are the exact locations of the two widely separated islands?
 
 ## Biomes
 
-9. What are the final biomes?
-10. Which proposed biome names are retained?
-11. Where are the biomes located?
-12. What are their depth ranges?
-13. What resources and hazards are unique to each biome?
-14. Are there hidden or undiscovered biomes?
+5. What are the final biomes?
+7. Where are the biomes located?
+8. What are their depth ranges?
+9. What resources and hazards are unique to each biome?
+10. Are there hidden or undiscovered biomes?
 
 ## Creatures and ecosystems
 
-15. How many creature species are included?
-16. What are the different creature size categories?
-17. What are the apex predators and leviathans?
-18. Which creatures are friendly, neutral, or hostile?
-19. How do creatures interact with one another?
-20. Are there migrations and life cycles?
-21. How do creatures react to submarines?
+11. How many creature species are included?
+12. What are the different creature size categories?
+13. What are the apex predators and leviathans?
+14. Which creatures are friendly, neutral, or hostile?
+15. How do creatures interact with one another?
+16. Are there migrations and life cycles?
+17. How do creatures react to submarines?
 
 ## Equipment and tools
 
-22. What diving suits are available?
-23. What suit upgrades exist?
-24. What tools can the player fabricate?
-25. Which tools can be upgraded?
-26. What are the specialised functions of different oxygen tanks?
+18. What diving suits are available?
+19. What suit upgrades exist?
+20. What tools can the player fabricate?
+21. Which tools can be upgraded?
+22. What are the specialised functions of different oxygen tanks?
 
 ## Submarines
 
-27. What are the final submarine classes and names?
-28. What are their dimensions and interior layouts?
-29. How many passengers can each carry?
-30. What are their depth ratings?
-31. What upgrades are available?
-32. Can submarines be customised externally?
-33. Are other underwater vehicles included?
+23. What are the final submarine classes and names?
+24. What are their dimensions and interior layouts?
+25. How many passengers can each carry?
+26. What are their depth ratings?
+27. What upgrades are available?
+28. Can submarines be customised externally?
+29. Are other underwater vehicles included?
 
 ## Fabrication and resources
 
-34. What is the complete fabrication catalogue?
-35. Are there different fabricator types?
-36. What materials are required for each recipe?
-37. How many fragments are required for each blueprint?
-38. Are certain blueprints exclusive to particular biomes?
-39. What is the complete resource catalogue?
-40. Which resources regenerate?
-41. How are biological resources collected?
+30. What is the complete fabrication catalogue?
+31. Are there different fabricator types?
+32. What materials are required for each recipe?
+33. How many fragments are required for each blueprint?
+34. Are certain blueprints exclusive to particular biomes?
+35. What is the complete resource catalogue?
+36. Which resources regenerate?
+37. How are biological resources collected?
 
 ## Bases
 
-42. What modules are available?
-43. How much can bases be customised in detail?
+38. What modules are available?
+39. How much can bases be customised in detail?
 
 ## Research and progression
 
-44. What are the research categories?
-45. Are there multiple progression paths?
-46. Which discoveries require revisiting earlier biomes?
+40. What are the research categories?
+41. Are there multiple progression paths?
+42. Which discoveries require revisiting earlier biomes?
 
 ## World events
 
-47. Are there dynamic world events?
-48. Do creature migrations affect the environment?
-49. Are bioluminescent blooms included?
-50. Can world events affect bases and vehicles?
+43. Are there dynamic world events?
+    No.
+44. Do creature migrations affect the environment?
+    No.
+45. Are bioluminescent blooms included?
+46. Can world events affect bases and vehicles?
 
 ## Audio
 
-51. How does music change with depth?
-52. How are creature sounds designed?
-53. How does JACE's dialogue integrate with environmental audio?
+47. How does music change with depth?
+48. How are creature sounds designed?
+49. How does JACE's dialogue integrate with environmental audio?
 
 
 ---
