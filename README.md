@@ -186,7 +186,7 @@ Colour customisation uses hue and saturation controls, similar to the vehicle co
 
 Skin Tone will have a number of preset colours of human skin tones to choose from, to prevent players from giving their skins bright blue skin tones, for example. 
 
-## 4.07 World-specific apperance
+## 4.07 World-specific appearance
 
 Players select one character per world. Their customised appearance is saved independently to that world. Customisation does not affect the other character presets or their default appearances. Character name, occupation, and background cannot be changed. 
 
