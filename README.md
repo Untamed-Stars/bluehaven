@@ -1621,7 +1621,8 @@ The following questions remain open and are to be worked on at a later date. Que
 
 2. What is the planet's overall geographical layout?
 3. How deep is the ocean?
-4. What are the exact locations of the two widely separated islands?
+   I'd say about two or three kilometres deep, so far? This is subject to change.
+5. What are the exact locations of the two widely separated islands?
 
 ## Biomes
 
@@ -1630,6 +1631,7 @@ The following questions remain open and are to be worked on at a later date. Que
 7. What are their depth ranges?
 8. What resources and hazards are unique to each biome?
 9. Are there hidden or undiscovered biomes?
+    Hmm... MAYBE THE WHOLE PLANET????
 
 ## Creatures and ecosystems
 
