@@ -1102,7 +1102,9 @@ Potential resource categories:
 | Technological | Wreckage, components, fragments |
 | Research | Samples, specimens, unusual materials |
 
-Blood Oil is an established example of a resource that can unlock a new fabrication recipe.
+Discovering a resource out in the world can unlock a new fabrication recipe.   
+Fabricating an item can unlock a new fabrication recipe.   
+This is not always true.   
 
 The complete resource catalogue is TBD.
 
@@ -1443,7 +1445,6 @@ The game should also provide individual settings so players can customise qualit
 
 ## 24.05 Save System
 
-**Status: DECIDED**  
 **Approach: Free manual saving with autosaving**
 
 The game will use a hybrid manual and automatic save system. Saving is not tied to an in-world object or save station.
@@ -1461,7 +1462,6 @@ The save system should be reliable, unobtrusive, and straightforward. Players sh
 
 ## 24.06 Accessibility
 
-**Status: DECIDED**  
 **Approach: Comprehensive accessibility support**
 
 BLUEHAVEN will include a dedicated accessibility and settings system. Accessibility is a core development consideration, not a small collection of options added at the end of production.
@@ -1566,7 +1566,7 @@ The following are established design decisions.
 ### Equipment and survival
 - [x] Basic diving suit and fins at the beginning.
 - [x] Basic oxygen tank at the beginning.
-- [x] Oxygen consumption increases with depth.
+- [x] Oxygen consumption increases certain depth points.
 - [x] Oxygen consumption stops increasing beyond 500m.
 - [x] Diving suits do not determine maximum depth.
 - [x] Submarines have maximum safe depths.
@@ -1583,14 +1583,14 @@ The following are established design decisions.
 ### World and gameplay
 - [x] Bases are central to research and progression.
 - [x] AI communication primarily happens through base terminals.
-- [x] Multiplayer supports up to four players in a shared world.
+- [x] Multiplayer will support up to four players in a shared world.
 - [x] Story progression, discoveries, base construction, and unlocked fabrication recipes are shared.
 - [x] Each diver retains their own inventory, equipment, gear, and character adaptations.
 - [x] Players can join existing worlds while a session is in progress.
 - [x] A disconnected non-host player's diver disappears, while their inventory and personal progression are saved for rejoining.
 - [x] Vehicles remain in the shared world when a player disconnects and are fully shared between players.
 - [x] Players must exit vehicles before leaving or disconnecting from a session.
-- [x] The host is Captain; the other player ranks are First Officer, Lieutenant, and Ensign.
+- [x] The host is Captain; the other player ranks are First Officer (Player 2), Lieutenant (Player 3), and Ensign (Player 4).
 - [x] If the host leaves, the session ends; there is no host migration.
 - [x] Only the host can manage or delete the world.
 - [x] Friendly fire is disabled between teammates.
@@ -1605,7 +1605,7 @@ The following are established design decisions.
 
 #  26. Unresolved Design Questions
 
-The following questions remain open and are to be worked on at a later date. Questions already answered in the design process have been incorporated into their relevant sections of the GDD. Questions already answered but still in this section remain to be updated and integrated into the GDD
+The following questions remain open and are to be worked on at a later date. Questions already answered in the design process have been incorporated into their relevant sections of the GDD. Questions already answered but still in this section remain to be updated and integrated into the GDD.
 
 ## Story and narrative
 
@@ -1621,75 +1621,75 @@ The following questions remain open and are to be worked on at a later date. Que
 ## Biomes
 
 5. What are the final biomes?
-7. Where are the biomes located?
-8. What are their depth ranges?
-9. What resources and hazards are unique to each biome?
-10. Are there hidden or undiscovered biomes?
+6. Where are the biomes located?
+7. What are their depth ranges?
+8. What resources and hazards are unique to each biome?
+9. Are there hidden or undiscovered biomes?
 
 ## Creatures and ecosystems
 
-11. How many creature species are included?
-12. What are the different creature size categories?
-13. What are the apex predators and leviathans?
-14. Which creatures are friendly, neutral, or hostile?
-15. How do creatures interact with one another?
-16. Are there migrations and life cycles?
-17. How do creatures react to submarines?
+10. How many creature species are included?
+11. What are the different creature size categories?
+12. What are the apex predators and leviathans?
+13. Which creatures are friendly, neutral, or hostile?
+14. How do creatures interact with one another?
+15. Are there migrations and life cycles?
+16. How do creatures react to submarines?
 
 ## Equipment and tools
 
-18. What diving suits are available?
-19. What suit upgrades exist?
-20. What tools can the player fabricate?
-21. Which tools can be upgraded?
-22. What are the specialised functions of different oxygen tanks?
+17. What diving suits are available?
+18. What suit upgrades exist?
+19. What tools can the player fabricate?
+20. Which tools can be upgraded?
+21. What are the specialised functions of different oxygen tanks?
 
 ## Submarines
 
-23. What are the final submarine classes and names?
-24. What are their dimensions and interior layouts?
-25. How many passengers can each carry?
-26. What are their depth ratings?
-27. What upgrades are available?
-28. Can submarines be customised externally?
-29. Are other underwater vehicles included?
+22. What are the final submarine classes and names?
+23. What are their dimensions and interior layouts?
+24. How many passengers can each carry?
+25. What are their depth ratings?
+26. What upgrades are available?
+27. Can submarines be customised externally?
+28. Are other underwater vehicles included?
 
 ## Fabrication and resources
 
-30. What is the complete fabrication catalogue?
-31. Are there different fabricator types?
-32. What materials are required for each recipe?
-33. How many fragments are required for each blueprint?
-34. Are certain blueprints exclusive to particular biomes?
-35. What is the complete resource catalogue?
-36. Which resources regenerate?
-37. How are biological resources collected?
+29. What is the complete fabrication catalogue?
+30. Are there different fabricator types?
+31. What materials are required for each recipe?
+32. How many fragments are required for each blueprint?
+33. Are certain blueprints exclusive to particular biomes?
+34. What is the complete resource catalogue?
+35. Which resources regenerate?
+36. How are biological resources collected?
 
 ## Bases
 
-38. What modules are available?
-39. How much can bases be customised in detail?
+37. What modules are available?
+38. How much can bases be customised in detail?
 
 ## Research and progression
 
-40. What are the research categories?
-41. Are there multiple progression paths?
-42. Which discoveries require revisiting earlier biomes?
+39. What are the research categories?
+40. Are there multiple progression paths?
+41. Which discoveries require revisiting earlier biomes?
 
 ## World events
 
-43. Are there dynamic world events?
+42. Are there dynamic world events?
     No.
-44. Do creature migrations affect the environment?
+43. Do creature migrations affect the environment?
     No.
-45. Are bioluminescent blooms included?
-46. Can world events affect bases and vehicles?
+44. Are bioluminescent blooms included?
+45. Can world events affect bases and vehicles?
 
 ## Audio
 
-47. How does music change with depth?
-48. How are creature sounds designed?
-49. How does JACE's dialogue integrate with environmental audio?
+46. How does music change with depth?
+47. How are creature sounds designed?
+48. How does JACE's dialogue integrate with environmental audio?
 
 
 ---
