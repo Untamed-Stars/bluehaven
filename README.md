@@ -121,7 +121,9 @@ Customisable features include:
 - Body build.
 - Standard survival suit colour
 
-### Body Builds Players can select from six predefined body builds:
+### Body Builds 
+
+Players can select from six predefined body builds:
 - Average
 - Slim
 - Broad
@@ -131,7 +133,9 @@ Customisable features include:
 
 Body builds are fixed presets. Individual body proportions cannot be adjusted independently, keeping character collision dimensions manageable.   
 
-### Hairstyles Players can select from the below hairstyles: 
+### Hairstyles    
+
+Players can select from the below hairstyles: 
 - Crew Cut
 - Pixie Cut
 - Textured Crop
@@ -175,11 +179,12 @@ Look up online reference for what each of these options looks like and model the
 ## 4.06 Colour customisation
 
 Colour customisation uses hue and saturation controls, similar to the vehicle colour customisation system in *Subnautica*. Players can use these controls to select their preferred colours for the below supported customisable features:
-Eye
-Hair Facial Hair
-Survival Suit Colour 
+- Eyes
+- Hair
+- Facial Hair
+- Survival Suit Colour 
 
-Skin Tone will have a number of skin tone preset colours to choose from, to prevent players from giving their skins bright blue skin tones, for example. 
+Skin Tone will have a number of preset colours of human skin tones to choose from, to prevent players from giving their skins bright blue skin tones, for example. 
 
 ## 4.07 World-specific apperance
 
