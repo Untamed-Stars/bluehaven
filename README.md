@@ -99,14 +99,14 @@ Full names are primarily used in ARC Pad personnel records. Characters are refer
 ## 4.03 Default skin appearances   
 
 Each character has a predefined default appearance.  
-| Character | Gender | Facial Hair | Hairstyle | Hair Colour | Body Build | 
-| --------------- | ------ | ------------- | --------------- | ----------- | ---------- | 
-| Rory Finn | Male | Clean Shaven | Curtains | Brown | Broad | 
-| Artie Pendelton | Male | Light Stubble | Messy Fringe | Black-brown | Average | 
-| Luna Villarreal | Female | None | Medium Wolf Cut | Blonde | Slim | 
-| Rocky Callahan | Male | Goatee | Crew Cut | Black | Broad | 
-| Mari Reyes | Female | None | Low Ponytail | Mousy Brown | Slim | 
-| Tessa Sutton | Female | None | Half Up | Brown | Slim |  
+| Character | Gender | Facial Hair | Hairstyle | Hair Colour | Body Build | Eye Colour |
+| --------------- | ------ | ------------- | --------------- | ----------- | ---------- | ---------- | 
+| Rory Finn | Male | Clean Shaven | Curtains | Brown | Broad | Brown | 
+| Artie Pendelton | Male | Light Stubble | Messy Fringe | Black-brown | Average | Blue | 
+| Luna Villarreal | Female | None | Medium Wolf Cut | Blonde | Slim | Hazel | 
+| Rocky Callahan | Male | Goatee | Crew Cut | Black | Broad | Blue | 
+| Mari Reyes | Female | None | Low Ponytail | Mousy Brown | Slim | Green | 
+| Tessa Sutton | Female | None | Half Up | Brown | Slim | Brown |   
 
 ## 4.05 Character customisation
 
