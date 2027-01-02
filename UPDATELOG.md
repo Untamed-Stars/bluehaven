@@ -1,7 +1,7 @@
 # BLUEHAVEN UPDATE LOG
-**Last update: 22/12/2026**  
+**Last update: 1/01/2027**  
 ---
-**Latest update: v0.0.06**
+**Latest update: v0.0.08**
 ---
 
 ## GDD UPDATES
@@ -17,3 +17,6 @@ Added Section 23, Technical Development, covering seamless chunk-based world str
 
 **Version 0.0.07 update:**  
 Expanded Section 21, Multiplayer, to define four-player cooperative progression, shared world state and fabrication, individual diver inventories and progression, joining existing worlds, disconnect and rejoin behaviour, fully shared vehicles, host/session rules, JACE's Captain/First Officer/Lieutenant/Ensign hierarchy, sleeping and AFK behaviour, disabled friendly fire, unrestricted interaction with shared world elements, host-only world management, and the possibility of a persistent hosted-world system in a future update. Resolved multiplayer questions have been removed from the unresolved design questions. Created a new file called UPDATELOG.md to keep track of updates.
+
+**Version 0.0.08 update:**   
+Expanded Section 4, Player Character, to introduce six selectable Sunray crew members with individual occupations, backgrounds, ages, and default appearances. Added detailed appearance customisation options, including hairstyles, facial hair, body builds, facial features, skin tones, eye colours, and survival suit colours, alongside world-specific appearance saving.
